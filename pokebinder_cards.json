@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:25:37.652Z",
-  "totalOwned": 336,
+  "lastUpdated": "2026-12-25T12:27:23.426Z",
+  "totalOwned": 337,
   "owned": {
     "2": {
       "id": 2,
@@ -1179,6 +1179,16 @@
       ],
       "dateAdded": "2026-10-31T11:44:10.552Z",
       "cardRarity": "holo"
+    },
+    "331": {
+      "id": 331,
+      "name": "cacnea",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/331.png",
+      "types": [
+        "grass"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T12:27:22.729Z"
     },
     "337": {
       "id": 337,
