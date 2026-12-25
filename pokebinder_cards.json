@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T13:07:17.044Z",
-  "totalOwned": 367,
+  "lastUpdated": "2026-12-25T13:08:00.596Z",
+  "totalOwned": 368,
   "owned": {
     "2": {
       "id": 2,
@@ -433,6 +433,17 @@
       ],
       "dateAdded": "2026-10-31T11:43:56.411Z",
       "cardRarity": "holo"
+    },
+    "82": {
+      "id": 82,
+      "name": "magneton",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T13:07:59.524Z"
     },
     "85": {
       "id": 85,
