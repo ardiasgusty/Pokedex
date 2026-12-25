@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:58:10.505Z",
-  "totalOwned": 353,
+  "lastUpdated": "2026-12-25T12:58:56.453Z",
+  "totalOwned": 354,
   "owned": {
     "2": {
       "id": 2,
@@ -2891,6 +2891,17 @@
       ],
       "dateAdded": "2026-10-31T11:44:48.977Z",
       "cardRarity": "holo"
+    },
+    "695": {
+      "id": 695,
+      "name": "heliolisk",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/695.png",
+      "types": [
+        "electric",
+        "normal"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T12:58:56.423Z"
     },
     "698": {
       "id": 698,
