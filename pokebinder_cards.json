@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T13:08:00.596Z",
-  "totalOwned": 368,
+  "lastUpdated": "2026-12-25T13:08:33.420Z",
+  "totalOwned": 369,
   "owned": {
     "2": {
       "id": 2,
@@ -3376,6 +3376,16 @@
       ],
       "dateAdded": "2026-10-31T11:44:57.223Z",
       "cardRarity": "holo"
+    },
+    "843": {
+      "id": 843,
+      "name": "silicobra",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/843.png",
+      "types": [
+        "ground"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T13:08:32.711Z"
     },
     "849": {
       "id": 849,
