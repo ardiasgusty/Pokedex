@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:34:32.870Z",
-  "totalOwned": 342,
+  "lastUpdated": "2026-12-25T12:34:52.843Z",
+  "totalOwned": 343,
   "owned": {
     "2": {
       "id": 2,
@@ -42,6 +42,16 @@
       ],
       "cardRarity": "normal",
       "dateAdded": "2026-12-25T12:34:32.244Z"
+    },
+    "9": {
+      "id": 9,
+      "name": "blastoise",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
+      "types": [
+        "water"
+      ],
+      "cardRarity": "holo",
+      "dateAdded": "2026-12-25T12:34:52.345Z"
     },
     "12": {
       "id": 12,
