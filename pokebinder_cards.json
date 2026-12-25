@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:21:42.560Z",
-  "totalOwned": 334,
+  "lastUpdated": "2026-12-25T12:24:21.615Z",
+  "totalOwned": 335,
   "owned": {
     "2": {
       "id": 2,
@@ -1369,6 +1369,17 @@
       ],
       "dateAdded": "2026-10-31T11:44:15.670Z",
       "cardRarity": "holo"
+    },
+    "416": {
+      "id": 416,
+      "name": "vespiquen",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/416.png",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T12:24:20.507Z"
     },
     "429": {
       "id": 429,
