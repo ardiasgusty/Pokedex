@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T13:05:19.889Z",
-  "totalOwned": 365,
+  "lastUpdated": "2026-12-25T13:06:53.925Z",
+  "totalOwned": 366,
   "owned": {
     "2": {
       "id": 2,
@@ -3611,6 +3611,16 @@
       ],
       "dateAdded": "2026-10-31T11:45:03.640Z",
       "cardRarity": "holo"
+    },
+    "956": {
+      "id": 956,
+      "name": "espathra",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/956.png",
+      "types": [
+        "psychic"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T13:06:52.418Z"
     },
     "958": {
       "id": 958,
