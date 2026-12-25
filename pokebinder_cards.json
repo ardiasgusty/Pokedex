@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T13:01:41.692Z",
-  "totalOwned": 358,
+  "lastUpdated": "2026-12-25T13:02:06.469Z",
+  "totalOwned": 359,
   "owned": {
     "2": {
       "id": 2,
@@ -1835,6 +1835,16 @@
       ],
       "dateAdded": "2026-10-31T11:44:23.797Z",
       "cardRarity": "holo"
+    },
+    "510": {
+      "id": 510,
+      "name": "liepard",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/510.png",
+      "types": [
+        "dark"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T13:02:05.780Z"
     },
     "512": {
       "id": 512,
