@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:16:47.218Z",
-  "totalOwned": 333,
+  "lastUpdated": "2026-12-25T12:21:42.560Z",
+  "totalOwned": 334,
   "owned": {
     "2": {
       "id": 2,
@@ -2693,6 +2693,17 @@
       ],
       "dateAdded": "2026-10-31T11:44:48.386Z",
       "cardRarity": "holo"
+    },
+    "686": {
+      "id": 686,
+      "name": "inkay",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/686.png",
+      "types": [
+        "dark",
+        "psychic"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T12:21:41.769Z"
     },
     "693": {
       "id": 693,
