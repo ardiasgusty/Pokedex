@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:59:46.235Z",
-  "totalOwned": 356,
+  "lastUpdated": "2026-12-25T13:01:14.920Z",
+  "totalOwned": 357,
   "owned": {
     "2": {
       "id": 2,
@@ -1030,6 +1030,17 @@
       ],
       "dateAdded": "2026-10-31T11:44:04.132Z",
       "cardRarity": "holo"
+    },
+    "256": {
+      "id": 256,
+      "name": "combusken",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/256.png",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T13:01:14.042Z"
     },
     "263": {
       "id": 263,
