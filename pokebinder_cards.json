@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T13:09:33.429Z",
-  "totalOwned": 369,
+  "lastUpdated": "2026-12-25T13:10:20.237Z",
+  "totalOwned": 370,
   "owned": {
     "2": {
       "id": 2,
@@ -295,6 +295,16 @@
       ],
       "dateAdded": "2026-10-31T11:43:56.395Z",
       "cardRarity": "holo"
+    },
+    "56": {
+      "id": 56,
+      "name": "mankey",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/56.png",
+      "types": [
+        "fighting"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T13:10:19.364Z"
     },
     "57": {
       "id": 57,
