@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:55:57.231Z",
-  "totalOwned": 350,
+  "lastUpdated": "2026-12-25T12:56:20.338Z",
+  "totalOwned": 351,
   "owned": {
     "2": {
       "id": 2,
@@ -2924,6 +2924,17 @@
       ],
       "dateAdded": "2026-10-31T11:44:50.192Z",
       "cardRarity": "holo"
+    },
+    "714": {
+      "id": 714,
+      "name": "noibat",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/714.png",
+      "types": [
+        "flying",
+        "dragon"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T12:56:19.499Z"
     },
     "715": {
       "id": 715,
