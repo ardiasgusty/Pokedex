@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T13:01:14.920Z",
-  "totalOwned": 357,
+  "lastUpdated": "2026-12-25T13:01:41.692Z",
+  "totalOwned": 358,
   "owned": {
     "2": {
       "id": 2,
@@ -1407,6 +1407,16 @@
       ],
       "dateAdded": "2026-10-31T11:44:12.861Z",
       "cardRarity": "holo"
+    },
+    "379": {
+      "id": 379,
+      "name": "registeel",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/379.png",
+      "types": [
+        "steel"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T13:01:41.138Z"
     },
     "383": {
       "id": 383,
