@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:58:56.453Z",
-  "totalOwned": 354,
+  "lastUpdated": "2026-12-25T12:59:24.408Z",
+  "totalOwned": 355,
   "owned": {
     "2": {
       "id": 2,
@@ -1125,6 +1125,16 @@
       ],
       "dateAdded": "2026-10-31T11:44:06.741Z",
       "cardRarity": "holo"
+    },
+    "288": {
+      "id": 288,
+      "name": "vigoroth",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/288.png",
+      "types": [
+        "normal"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T12:59:23.771Z"
     },
     "291": {
       "id": 291,
