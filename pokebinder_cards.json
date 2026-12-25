@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T13:06:53.925Z",
-  "totalOwned": 366,
+  "lastUpdated": "2026-12-25T13:07:17.044Z",
+  "totalOwned": 367,
   "owned": {
     "2": {
       "id": 2,
@@ -1682,6 +1682,16 @@
       ],
       "cardRarity": "normal",
       "dateAdded": "2026-12-25T13:03:24.805Z"
+    },
+    "466": {
+      "id": 466,
+      "name": "electivire",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/466.png",
+      "types": [
+        "electric"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T13:07:16.445Z"
     },
     "467": {
       "id": 467,
