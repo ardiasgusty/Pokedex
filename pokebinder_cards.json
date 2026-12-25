@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-10-31T13:59:11.564Z",
-  "totalOwned": 332,
+  "lastUpdated": "2026-12-25T12:16:47.218Z",
+  "totalOwned": 333,
   "owned": {
     "2": {
       "id": 2,
@@ -22,6 +22,16 @@
       ],
       "dateAdded": "2026-10-31T10:52:10.589Z",
       "cardRarity": "holo"
+    },
+    "7": {
+      "id": 7,
+      "name": "squirtle",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+      "types": [
+        "water"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T12:16:47.176Z"
     },
     "12": {
       "id": 12,
