@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:33:49.750Z",
-  "totalOwned": 341,
+  "lastUpdated": "2026-12-25T12:34:32.870Z",
+  "totalOwned": 342,
   "owned": {
     "2": {
       "id": 2,
@@ -32,6 +32,16 @@
       ],
       "cardRarity": "normal",
       "dateAdded": "2026-12-25T12:16:47.176Z"
+    },
+    "8": {
+      "id": 8,
+      "name": "wartortle",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png",
+      "types": [
+        "water"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T12:34:32.244Z"
     },
     "12": {
       "id": 12,
