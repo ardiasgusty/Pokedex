@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:27:23.426Z",
-  "totalOwned": 337,
+  "lastUpdated": "2026-12-25T12:28:15.526Z",
+  "totalOwned": 338,
   "owned": {
     "2": {
       "id": 2,
@@ -1221,6 +1221,16 @@
       ],
       "dateAdded": "2026-10-31T11:44:11.390Z",
       "cardRarity": "holo"
+    },
+    "352": {
+      "id": 352,
+      "name": "kecleon",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/352.png",
+      "types": [
+        "normal"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T12:28:14.799Z"
     },
     "353": {
       "id": 353,
