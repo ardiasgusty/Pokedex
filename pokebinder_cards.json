@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T13:02:34.741Z",
-  "totalOwned": 360,
+  "lastUpdated": "2026-12-25T13:03:16.065Z",
+  "totalOwned": 361,
   "owned": {
     "2": {
       "id": 2,
@@ -1534,6 +1534,16 @@
       ],
       "cardRarity": "normal",
       "dateAdded": "2026-12-25T12:24:20.507Z"
+    },
+    "418": {
+      "id": 418,
+      "name": "buizel",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/418.png",
+      "types": [
+        "water"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T13:03:15.020Z"
     },
     "429": {
       "id": 429,
