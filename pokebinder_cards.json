@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T13:08:33.420Z",
+  "lastUpdated": "2026-12-25T13:08:51.174Z",
   "totalOwned": 369,
   "owned": {
     "2": {
@@ -303,8 +303,8 @@
       "types": [
         "fighting"
       ],
-      "dateAdded": "2026-10-31T11:43:56.398Z",
-      "cardRarity": "holo"
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T13:08:50.252Z"
     },
     "58": {
       "id": 58,
