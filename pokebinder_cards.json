@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:53:05.608Z",
-  "totalOwned": 348,
+  "lastUpdated": "2026-12-25T12:54:43.057Z",
+  "totalOwned": 349,
   "owned": {
     "2": {
       "id": 2,
@@ -1599,6 +1599,16 @@
       ],
       "dateAdded": "2026-10-31T11:44:20.148Z",
       "cardRarity": "holo"
+    },
+    "480": {
+      "id": 480,
+      "name": "uxie",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/480.png",
+      "types": [
+        "psychic"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T12:54:42.968Z"
     },
     "485": {
       "id": 485,
