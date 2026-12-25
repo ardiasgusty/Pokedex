@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:56:20.338Z",
-  "totalOwned": 351,
+  "lastUpdated": "2026-12-25T12:57:14.393Z",
+  "totalOwned": 352,
   "owned": {
     "2": {
       "id": 2,
@@ -926,6 +926,16 @@
       ],
       "dateAdded": "2026-10-31T11:44:00.320Z",
       "cardRarity": "holo"
+    },
+    "217": {
+      "id": 217,
+      "name": "ursaring",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/217.png",
+      "types": [
+        "normal"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T12:57:13.471Z"
     },
     "218": {
       "id": 218,
