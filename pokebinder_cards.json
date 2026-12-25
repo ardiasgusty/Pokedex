@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T13:04:57.438Z",
-  "totalOwned": 364,
+  "lastUpdated": "2026-12-25T13:05:19.889Z",
+  "totalOwned": 365,
   "owned": {
     "2": {
       "id": 2,
@@ -1566,6 +1566,16 @@
       ],
       "cardRarity": "normal",
       "dateAdded": "2026-12-25T13:03:15.020Z"
+    },
+    "419": {
+      "id": 419,
+      "name": "floatzel",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/419.png",
+      "types": [
+        "water"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T13:05:19.279Z"
     },
     "429": {
       "id": 429,
