@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T13:03:16.065Z",
-  "totalOwned": 361,
+  "lastUpdated": "2026-12-25T13:03:25.633Z",
+  "totalOwned": 362,
   "owned": {
     "2": {
       "id": 2,
@@ -1639,6 +1639,17 @@
       ],
       "dateAdded": "2026-10-31T11:44:19.284Z",
       "cardRarity": "holo"
+    },
+    "459": {
+      "id": 459,
+      "name": "snover",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/459.png",
+      "types": [
+        "grass",
+        "ice"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T13:03:24.805Z"
     },
     "467": {
       "id": 467,
