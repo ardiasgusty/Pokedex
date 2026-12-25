@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T13:04:31.862Z",
-  "totalOwned": 363,
+  "lastUpdated": "2026-12-25T13:04:57.438Z",
+  "totalOwned": 364,
   "owned": {
     "2": {
       "id": 2,
@@ -1385,6 +1385,17 @@
       ],
       "dateAdded": "2026-10-31T11:44:12.258Z",
       "cardRarity": "holo"
+    },
+    "363": {
+      "id": 363,
+      "name": "spheal",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/363.png",
+      "types": [
+        "ice",
+        "water"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T13:04:56.746Z"
     },
     "368": {
       "id": 368,
