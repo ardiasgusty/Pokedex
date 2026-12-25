@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:59:24.408Z",
-  "totalOwned": 355,
+  "lastUpdated": "2026-12-25T12:59:46.235Z",
+  "totalOwned": 356,
   "owned": {
     "2": {
       "id": 2,
@@ -1303,6 +1303,16 @@
       ],
       "dateAdded": "2026-10-31T11:44:11.390Z",
       "cardRarity": "holo"
+    },
+    "351": {
+      "id": 351,
+      "name": "castform",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/351.png",
+      "types": [
+        "normal"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T12:59:45.222Z"
     },
     "352": {
       "id": 352,
