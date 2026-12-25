@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:28:15.526Z",
-  "totalOwned": 338,
+  "lastUpdated": "2026-12-25T12:29:55.870Z",
+  "totalOwned": 339,
   "owned": {
     "2": {
       "id": 2,
@@ -740,6 +740,17 @@
       ],
       "dateAdded": "2026-10-31T11:43:57.606Z",
       "cardRarity": "holo"
+    },
+    "178": {
+      "id": 178,
+      "name": "xatu",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/178.png",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T12:29:54.865Z"
     },
     "179": {
       "id": 179,
