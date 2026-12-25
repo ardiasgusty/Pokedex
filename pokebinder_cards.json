@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:47:13.564Z",
-  "totalOwned": 346,
+  "lastUpdated": "2026-12-25T12:51:38.699Z",
+  "totalOwned": 347,
   "owned": {
     "2": {
       "id": 2,
@@ -2786,6 +2786,17 @@
       ],
       "cardRarity": "normal",
       "dateAdded": "2026-12-25T12:25:36.955Z"
+    },
+    "662": {
+      "id": 662,
+      "name": "fletchinder",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/662.png",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T12:51:37.651Z"
     },
     "664": {
       "id": 664,
