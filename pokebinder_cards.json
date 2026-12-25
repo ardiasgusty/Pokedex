@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T13:11:28.680Z",
-  "totalOwned": 371,
+  "lastUpdated": "2026-12-25T13:11:48.349Z",
+  "totalOwned": 372,
   "owned": {
     "2": {
       "id": 2,
@@ -652,6 +652,16 @@
       ],
       "cardRarity": "normal",
       "dateAdded": "2026-10-31T13:18:55.972Z"
+    },
+    "127": {
+      "id": 127,
+      "name": "pinsir",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/127.png",
+      "types": [
+        "bug"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T13:11:47.399Z"
     },
     "130": {
       "id": 130,
