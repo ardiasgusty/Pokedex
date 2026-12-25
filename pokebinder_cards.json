@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T13:10:20.237Z",
-  "totalOwned": 370,
+  "lastUpdated": "2026-12-25T13:11:28.680Z",
+  "totalOwned": 371,
   "owned": {
     "2": {
       "id": 2,
@@ -1491,6 +1491,16 @@
       ],
       "dateAdded": "2026-10-31T11:44:13.465Z",
       "cardRarity": "holo"
+    },
+    "387": {
+      "id": 387,
+      "name": "turtwig",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/387.png",
+      "types": [
+        "grass"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T13:11:28.017Z"
     },
     "393": {
       "id": 393,
