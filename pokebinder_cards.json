@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:34:52.843Z",
-  "totalOwned": 343,
+  "lastUpdated": "2026-12-25T12:37:50.656Z",
+  "totalOwned": 344,
   "owned": {
     "2": {
       "id": 2,
@@ -305,6 +305,16 @@
       ],
       "dateAdded": "2026-10-31T11:43:56.398Z",
       "cardRarity": "holo"
+    },
+    "58": {
+      "id": 58,
+      "name": "growlithe",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/58.png",
+      "types": [
+        "fire"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T12:37:49.625Z"
     },
     "59": {
       "id": 59,
