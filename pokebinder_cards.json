@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T13:02:06.469Z",
-  "totalOwned": 359,
+  "lastUpdated": "2026-12-25T13:02:34.741Z",
+  "totalOwned": 360,
   "owned": {
     "2": {
       "id": 2,
@@ -549,6 +549,16 @@
       ],
       "dateAdded": "2026-10-31T11:43:56.423Z",
       "cardRarity": "holo"
+    },
+    "109": {
+      "id": 109,
+      "name": "koffing",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/109.png",
+      "types": [
+        "poison"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T13:02:33.979Z"
     },
     "112": {
       "id": 112,
