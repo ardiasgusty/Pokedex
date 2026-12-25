@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T12:38:54.708Z",
-  "totalOwned": 345,
+  "lastUpdated": "2026-12-25T12:47:13.564Z",
+  "totalOwned": 346,
   "owned": {
     "2": {
       "id": 2,
@@ -1156,6 +1156,17 @@
       ],
       "dateAdded": "2026-10-31T11:44:08.346Z",
       "cardRarity": "holo"
+    },
+    "302": {
+      "id": 302,
+      "name": "sableye",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/302.png",
+      "types": [
+        "dark",
+        "ghost"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T12:47:12.687Z"
     },
     "303": {
       "id": 303,
