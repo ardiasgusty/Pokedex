@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T13:11:48.349Z",
-  "totalOwned": 372,
+  "lastUpdated": "2026-12-25T13:12:06.869Z",
+  "totalOwned": 373,
   "owned": {
     "2": {
       "id": 2,
@@ -3003,6 +3003,16 @@
       ],
       "cardRarity": "normal",
       "dateAdded": "2026-10-31T13:53:06.479Z"
+    },
+    "665": {
+      "id": 665,
+      "name": "spewpa",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/665.png",
+      "types": [
+        "bug"
+      ],
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-25T13:12:06.316Z"
     },
     "667": {
       "id": 667,
