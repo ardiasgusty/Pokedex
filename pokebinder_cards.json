@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-28T04:35:16.973Z",
-  "totalOwned": 374,
+  "lastUpdated": "2026-12-28T04:36:04.596Z",
+  "totalOwned": 375,
   "owned": {
     "2": {
       "id": 2,
@@ -12,6 +12,17 @@
       ],
       "cardRarity": "normal",
       "dateAdded": "2026-10-31T13:49:10.984Z"
+    },
+    "3": {
+      "id": 3,
+      "name": "venusaur",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "cardRarity": "holo",
+      "dateAdded": "2026-12-28T04:36:04.585Z"
     },
     "4": {
       "id": 4,
