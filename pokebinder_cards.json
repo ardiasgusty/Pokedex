@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T04:34:33.318Z",
+  "lastUpdated": "2026-12-28T04:34:48.633Z",
   "totalOwned": 375,
   "owned": {
     "2": {
@@ -21,8 +21,8 @@
         "grass",
         "poison"
       ],
-      "cardRarity": "secret-rare",
-      "dateAdded": "2026-12-28T04:34:32.287Z"
+      "cardRarity": "normal",
+      "dateAdded": "2026-12-28T04:34:47.589Z"
     },
     "4": {
       "id": 4,
