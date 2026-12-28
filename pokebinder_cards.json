@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T04:37:06.601Z",
+  "lastUpdated": "2026-12-28T06:37:49.230Z",
   "totalOwned": 374,
   "owned": {
     "2": {
@@ -11,7 +11,8 @@
         "poison"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:49:10.984Z"
+      "dateAdded": "2026-10-31T13:49:10.984Z",
+      "cardLanguage": "en"
     },
     "4": {
       "id": 4,
@@ -21,7 +22,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T10:52:10.589Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "7": {
       "id": 7,
@@ -31,7 +33,8 @@
         "water"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:16:47.176Z"
+      "dateAdded": "2026-12-25T12:16:47.176Z",
+      "cardLanguage": "id"
     },
     "8": {
       "id": 8,
@@ -41,7 +44,8 @@
         "water"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:34:32.244Z"
+      "dateAdded": "2026-12-25T12:34:32.244Z",
+      "cardLanguage": "en"
     },
     "9": {
       "id": 9,
@@ -51,7 +55,8 @@
         "water"
       ],
       "cardRarity": "holo",
-      "dateAdded": "2026-12-25T12:34:52.345Z"
+      "dateAdded": "2026-12-25T12:34:52.345Z",
+      "cardLanguage": "en"
     },
     "10": {
       "id": 10,
@@ -61,7 +66,8 @@
         "bug"
       ],
       "cardRarity": "holo",
-      "dateAdded": "2026-12-28T04:20:55.769Z"
+      "dateAdded": "2026-12-28T04:20:55.769Z",
+      "cardLanguage": "en"
     },
     "12": {
       "id": 12,
@@ -72,7 +78,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:15:00.457Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "13": {
       "id": 13,
@@ -83,7 +90,8 @@
         "poison"
       ],
       "dateAdded": "2026-10-31T11:15:00.458Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "22": {
       "id": 22,
@@ -94,7 +102,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:15:00.460Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "23": {
       "id": 23,
@@ -104,7 +113,8 @@
         "poison"
       ],
       "dateAdded": "2026-10-31T11:15:00.462Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "25": {
       "id": 25,
@@ -114,7 +124,8 @@
         "electric"
       ],
       "dateAdded": "2026-10-31T10:52:10.589Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "26": {
       "id": 26,
@@ -124,7 +135,8 @@
         "electric"
       ],
       "dateAdded": "2026-10-31T11:15:00.464Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "31": {
       "id": 31,
@@ -135,7 +147,8 @@
         "ground"
       ],
       "dateAdded": "2026-10-31T11:15:00.466Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "34": {
       "id": 34,
@@ -146,7 +159,8 @@
         "ground"
       ],
       "dateAdded": "2026-10-31T11:15:00.469Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "37": {
       "id": 37,
@@ -156,7 +170,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:43:56.391Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "38": {
       "id": 38,
@@ -166,7 +181,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:43:56.391Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "39": {
       "id": 39,
@@ -177,7 +193,8 @@
         "fairy"
       ],
       "dateAdded": "2026-10-31T11:43:56.391Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "41": {
       "id": 41,
@@ -188,7 +205,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:43:56.391Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "43": {
       "id": 43,
@@ -199,7 +217,8 @@
         "poison"
       ],
       "dateAdded": "2026-10-31T11:43:56.391Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "44": {
       "id": 44,
@@ -210,7 +229,8 @@
         "poison"
       ],
       "dateAdded": "2026-10-31T11:43:56.391Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "45": {
       "id": 45,
@@ -221,7 +241,8 @@
         "poison"
       ],
       "dateAdded": "2026-10-31T11:43:56.391Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "46": {
       "id": 46,
@@ -232,7 +253,8 @@
         "grass"
       ],
       "dateAdded": "2026-10-31T11:43:56.391Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "47": {
       "id": 47,
@@ -243,7 +265,8 @@
         "grass"
       ],
       "dateAdded": "2026-10-31T11:43:56.391Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "48": {
       "id": 48,
@@ -254,7 +277,8 @@
         "poison"
       ],
       "dateAdded": "2026-10-31T11:43:56.391Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "50": {
       "id": 50,
@@ -264,7 +288,8 @@
         "ground"
       ],
       "dateAdded": "2026-10-31T11:43:56.391Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "51": {
       "id": 51,
@@ -274,7 +299,8 @@
         "ground"
       ],
       "dateAdded": "2026-10-31T11:43:56.391Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "52": {
       "id": 52,
@@ -284,7 +310,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:43:56.391Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "54": {
       "id": 54,
@@ -294,7 +321,8 @@
         "water"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:22:27.154Z"
+      "dateAdded": "2026-10-31T13:22:27.154Z",
+      "cardLanguage": "en"
     },
     "55": {
       "id": 55,
@@ -304,7 +332,8 @@
         "water"
       ],
       "dateAdded": "2026-10-31T11:43:56.395Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "56": {
       "id": 56,
@@ -314,7 +343,8 @@
         "fighting"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T13:10:19.364Z"
+      "dateAdded": "2026-12-25T13:10:19.364Z",
+      "cardLanguage": "en"
     },
     "57": {
       "id": 57,
@@ -324,7 +354,8 @@
         "fighting"
       ],
       "cardRarity": "holo",
-      "dateAdded": "2026-12-25T13:09:32.775Z"
+      "dateAdded": "2026-12-25T13:09:32.775Z",
+      "cardLanguage": "en"
     },
     "58": {
       "id": 58,
@@ -334,7 +365,8 @@
         "fire"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:37:49.625Z"
+      "dateAdded": "2026-12-25T12:37:49.625Z",
+      "cardLanguage": "en"
     },
     "59": {
       "id": 59,
@@ -344,7 +376,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:43:56.400Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "62": {
       "id": 62,
@@ -355,7 +388,8 @@
         "fighting"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:21:20.854Z"
+      "dateAdded": "2026-10-31T13:21:20.854Z",
+      "cardLanguage": "en"
     },
     "63": {
       "id": 63,
@@ -365,7 +399,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:43:56.401Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "67": {
       "id": 67,
@@ -375,7 +410,8 @@
         "fighting"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:38:47.053Z"
+      "dateAdded": "2026-12-25T12:38:47.053Z",
+      "cardLanguage": "en"
     },
     "69": {
       "id": 69,
@@ -386,7 +422,8 @@
         "poison"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:50:18.413Z"
+      "dateAdded": "2026-10-31T13:50:18.413Z",
+      "cardLanguage": "en"
     },
     "71": {
       "id": 71,
@@ -397,7 +434,8 @@
         "poison"
       ],
       "dateAdded": "2026-10-31T11:43:56.403Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "72": {
       "id": 72,
@@ -408,7 +446,8 @@
         "poison"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:22:43.286Z"
+      "dateAdded": "2026-10-31T13:22:43.286Z",
+      "cardLanguage": "en"
     },
     "74": {
       "id": 74,
@@ -419,7 +458,8 @@
         "ground"
       ],
       "dateAdded": "2026-10-31T11:43:56.405Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "79": {
       "id": 79,
@@ -430,7 +470,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:43:56.407Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "80": {
       "id": 80,
@@ -441,7 +482,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:43:56.409Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "81": {
       "id": 81,
@@ -452,7 +494,8 @@
         "steel"
       ],
       "dateAdded": "2026-10-31T11:43:56.411Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "82": {
       "id": 82,
@@ -463,7 +506,8 @@
         "steel"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T13:07:59.524Z"
+      "dateAdded": "2026-12-25T13:07:59.524Z",
+      "cardLanguage": "en"
     },
     "85": {
       "id": 85,
@@ -474,7 +518,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:43:56.412Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "86": {
       "id": 86,
@@ -484,7 +529,8 @@
         "water"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:29:59.652Z"
+      "dateAdded": "2026-10-31T13:29:59.652Z",
+      "cardLanguage": "en"
     },
     "87": {
       "id": 87,
@@ -495,7 +541,8 @@
         "ice"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:21:34.837Z"
+      "dateAdded": "2026-10-31T13:21:34.837Z",
+      "cardLanguage": "en"
     },
     "92": {
       "id": 92,
@@ -506,7 +553,8 @@
         "poison"
       ],
       "dateAdded": "2026-10-31T11:43:56.414Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "95": {
       "id": 95,
@@ -517,7 +565,8 @@
         "ground"
       ],
       "dateAdded": "2026-10-31T11:43:56.416Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "96": {
       "id": 96,
@@ -527,7 +576,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:43:56.418Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "98": {
       "id": 98,
@@ -537,7 +587,8 @@
         "water"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:22:51.537Z"
+      "dateAdded": "2026-10-31T13:22:51.537Z",
+      "cardLanguage": "en"
     },
     "100": {
       "id": 100,
@@ -547,7 +598,8 @@
         "electric"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:16:59.570Z"
+      "dateAdded": "2026-10-31T13:16:59.570Z",
+      "cardLanguage": "en"
     },
     "102": {
       "id": 102,
@@ -558,7 +610,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:43:56.420Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "103": {
       "id": 103,
@@ -569,7 +622,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:43:56.421Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "108": {
       "id": 108,
@@ -579,7 +633,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:43:56.423Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "109": {
       "id": 109,
@@ -589,7 +644,8 @@
         "poison"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T13:02:33.979Z"
+      "dateAdded": "2026-12-25T13:02:33.979Z",
+      "cardLanguage": "en"
     },
     "112": {
       "id": 112,
@@ -600,7 +656,8 @@
         "rock"
       ],
       "dateAdded": "2026-10-31T11:43:56.426Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "114": {
       "id": 114,
@@ -610,7 +667,8 @@
         "grass"
       ],
       "dateAdded": "2026-10-31T11:43:56.428Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "117": {
       "id": 117,
@@ -620,7 +678,8 @@
         "water"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:23:23.887Z"
+      "dateAdded": "2026-10-31T13:23:23.887Z",
+      "cardLanguage": "en"
     },
     "118": {
       "id": 118,
@@ -630,7 +689,8 @@
         "water"
       ],
       "dateAdded": "2026-10-31T11:43:56.429Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "119": {
       "id": 119,
@@ -640,7 +700,8 @@
         "water"
       ],
       "dateAdded": "2026-10-31T11:43:56.431Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "124": {
       "id": 124,
@@ -651,7 +712,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:43:56.433Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "125": {
       "id": 125,
@@ -661,7 +723,8 @@
         "electric"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:18:55.972Z"
+      "dateAdded": "2026-10-31T13:18:55.972Z",
+      "cardLanguage": "en"
     },
     "127": {
       "id": 127,
@@ -671,7 +734,8 @@
         "bug"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T13:11:47.399Z"
+      "dateAdded": "2026-12-25T13:11:47.399Z",
+      "cardLanguage": "en"
     },
     "130": {
       "id": 130,
@@ -682,7 +746,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:43:56.435Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "131": {
       "id": 131,
@@ -693,7 +758,8 @@
         "ice"
       ],
       "dateAdded": "2026-10-31T11:43:56.438Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "135": {
       "id": 135,
@@ -703,7 +769,8 @@
         "electric"
       ],
       "dateAdded": "2026-10-31T11:43:56.439Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "136": {
       "id": 136,
@@ -713,7 +780,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:43:56.442Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "138": {
       "id": 138,
@@ -724,7 +792,8 @@
         "water"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:23:07.987Z"
+      "dateAdded": "2026-10-31T13:23:07.987Z",
+      "cardLanguage": "en"
     },
     "139": {
       "id": 139,
@@ -735,7 +804,8 @@
         "water"
       ],
       "dateAdded": "2026-10-31T11:43:56.443Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "141": {
       "id": 141,
@@ -746,7 +816,8 @@
         "water"
       ],
       "dateAdded": "2026-10-31T11:43:56.445Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "144": {
       "id": 144,
@@ -757,7 +828,8 @@
         "flying"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T13:04:31.192Z"
+      "dateAdded": "2026-12-25T13:04:31.192Z",
+      "cardLanguage": "en"
     },
     "146": {
       "id": 146,
@@ -768,7 +840,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:43:56.447Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "147": {
       "id": 147,
@@ -778,7 +851,8 @@
         "dragon"
       ],
       "dateAdded": "2026-10-31T11:43:56.449Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "149": {
       "id": 149,
@@ -789,7 +863,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:43:56.452Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "150": {
       "id": 150,
@@ -799,7 +874,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:43:56.454Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "153": {
       "id": 153,
@@ -809,7 +885,8 @@
         "grass"
       ],
       "dateAdded": "2026-10-31T11:43:56.768Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "159": {
       "id": 159,
@@ -819,7 +896,8 @@
         "water"
       ],
       "dateAdded": "2026-10-31T11:43:57.103Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "163": {
       "id": 163,
@@ -830,7 +908,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:43:57.358Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "177": {
       "id": 177,
@@ -841,7 +920,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:43:57.606Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "178": {
       "id": 178,
@@ -852,7 +932,8 @@
         "flying"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:29:54.865Z"
+      "dateAdded": "2026-12-25T12:29:54.865Z",
+      "cardLanguage": "en"
     },
     "179": {
       "id": 179,
@@ -862,7 +943,8 @@
         "electric"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:18:15.671Z"
+      "dateAdded": "2026-10-31T13:18:15.671Z",
+      "cardLanguage": "en"
     },
     "181": {
       "id": 181,
@@ -872,7 +954,8 @@
         "electric"
       ],
       "dateAdded": "2026-10-31T11:43:57.909Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "183": {
       "id": 183,
@@ -883,7 +966,8 @@
         "fairy"
       ],
       "dateAdded": "2026-10-31T11:43:58.210Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "185": {
       "id": 185,
@@ -893,7 +977,8 @@
         "rock"
       ],
       "dateAdded": "2026-10-31T11:43:58.512Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "190": {
       "id": 190,
@@ -903,7 +988,8 @@
         "normal"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:16:49.338Z"
+      "dateAdded": "2026-10-31T13:16:49.338Z",
+      "cardLanguage": "en"
     },
     "196": {
       "id": 196,
@@ -913,7 +999,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:43:58.810Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "199": {
       "id": 199,
@@ -924,7 +1011,8 @@
         "psychic"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:29:43.535Z"
+      "dateAdded": "2026-10-31T13:29:43.535Z",
+      "cardLanguage": "en"
     },
     "200": {
       "id": 200,
@@ -934,7 +1022,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:43:59.116Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "202": {
       "id": 202,
@@ -944,7 +1033,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:43:59.412Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "206": {
       "id": 206,
@@ -954,7 +1044,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:43:59.715Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "208": {
       "id": 208,
@@ -965,7 +1056,8 @@
         "ground"
       ],
       "dateAdded": "2026-10-31T11:44:00.017Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "213": {
       "id": 213,
@@ -976,7 +1068,8 @@
         "rock"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:50:57.863Z"
+      "dateAdded": "2026-10-31T13:50:57.863Z",
+      "cardLanguage": "en"
     },
     "215": {
       "id": 215,
@@ -987,7 +1080,8 @@
         "ice"
       ],
       "dateAdded": "2026-10-31T11:44:00.320Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "217": {
       "id": 217,
@@ -997,7 +1091,8 @@
         "normal"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:57:13.471Z"
+      "dateAdded": "2026-12-25T12:57:13.471Z",
+      "cardLanguage": "en"
     },
     "218": {
       "id": 218,
@@ -1007,7 +1102,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:44:01.018Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "219": {
       "id": 219,
@@ -1018,7 +1114,8 @@
         "rock"
       ],
       "dateAdded": "2026-10-31T11:44:01.321Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "228": {
       "id": 228,
@@ -1029,7 +1126,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:44:01.624Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "233": {
       "id": 233,
@@ -1039,7 +1137,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:44:01.923Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "237": {
       "id": 237,
@@ -1049,7 +1148,8 @@
         "fighting"
       ],
       "dateAdded": "2026-10-31T11:44:02.226Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "243": {
       "id": 243,
@@ -1059,7 +1159,8 @@
         "electric"
       ],
       "dateAdded": "2026-10-31T11:44:02.526Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "244": {
       "id": 244,
@@ -1069,7 +1170,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:44:03.124Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "246": {
       "id": 246,
@@ -1080,7 +1182,8 @@
         "ground"
       ],
       "dateAdded": "2026-10-31T11:44:03.829Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "248": {
       "id": 248,
@@ -1091,7 +1194,8 @@
         "dark"
       ],
       "dateAdded": "2026-10-31T11:44:04.132Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "256": {
       "id": 256,
@@ -1102,7 +1206,8 @@
         "fighting"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T13:01:14.042Z"
+      "dateAdded": "2026-12-25T13:01:14.042Z",
+      "cardLanguage": "en"
     },
     "263": {
       "id": 263,
@@ -1112,7 +1217,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:44:04.431Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "265": {
       "id": 265,
@@ -1122,7 +1228,8 @@
         "bug"
       ],
       "dateAdded": "2026-10-31T11:44:04.731Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "266": {
       "id": 266,
@@ -1132,7 +1239,8 @@
         "bug"
       ],
       "dateAdded": "2026-10-31T11:44:04.994Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "267": {
       "id": 267,
@@ -1143,7 +1251,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:05.249Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "268": {
       "id": 268,
@@ -1153,7 +1262,8 @@
         "bug"
       ],
       "dateAdded": "2026-10-31T11:44:05.506Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "269": {
       "id": 269,
@@ -1164,7 +1274,8 @@
         "poison"
       ],
       "dateAdded": "2026-10-31T11:44:05.759Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "271": {
       "id": 271,
@@ -1175,7 +1286,8 @@
         "grass"
       ],
       "dateAdded": "2026-10-31T11:44:06.138Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "280": {
       "id": 280,
@@ -1186,7 +1298,8 @@
         "fairy"
       ],
       "dateAdded": "2026-10-31T11:44:06.440Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "281": {
       "id": 281,
@@ -1197,7 +1310,8 @@
         "fairy"
       ],
       "dateAdded": "2026-10-31T11:44:06.741Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "288": {
       "id": 288,
@@ -1207,7 +1321,8 @@
         "normal"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:59:23.771Z"
+      "dateAdded": "2026-12-25T12:59:23.771Z",
+      "cardLanguage": "en"
     },
     "291": {
       "id": 291,
@@ -1218,7 +1333,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:07.044Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "297": {
       "id": 297,
@@ -1228,7 +1344,8 @@
         "fighting"
       ],
       "dateAdded": "2026-10-31T11:44:07.301Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "300": {
       "id": 300,
@@ -1238,7 +1355,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:44:07.569Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "301": {
       "id": 301,
@@ -1248,7 +1366,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:44:08.346Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "302": {
       "id": 302,
@@ -1259,7 +1378,8 @@
         "ghost"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:47:12.687Z"
+      "dateAdded": "2026-12-25T12:47:12.687Z",
+      "cardLanguage": "en"
     },
     "303": {
       "id": 303,
@@ -1270,7 +1390,8 @@
         "fairy"
       ],
       "dateAdded": "2026-10-31T11:44:08.646Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "307": {
       "id": 307,
@@ -1281,7 +1402,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:44:08.948Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "309": {
       "id": 309,
@@ -1291,7 +1413,8 @@
         "electric"
       ],
       "dateAdded": "2026-10-31T11:44:09.250Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "318": {
       "id": 318,
@@ -1302,7 +1425,8 @@
         "dark"
       ],
       "dateAdded": "2026-10-31T11:44:09.751Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "320": {
       "id": 320,
@@ -1312,7 +1436,8 @@
         "water"
       ],
       "dateAdded": "2026-10-31T11:44:10.018Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "322": {
       "id": 322,
@@ -1323,7 +1448,8 @@
         "ground"
       ],
       "dateAdded": "2026-10-31T11:44:10.265Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "328": {
       "id": 328,
@@ -1333,7 +1459,8 @@
         "ground"
       ],
       "dateAdded": "2026-10-31T11:44:10.552Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "331": {
       "id": 331,
@@ -1343,7 +1470,8 @@
         "grass"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:27:22.729Z"
+      "dateAdded": "2026-12-25T12:27:22.729Z",
+      "cardLanguage": "en"
     },
     "337": {
       "id": 337,
@@ -1354,7 +1482,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:44:10.855Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "338": {
       "id": 338,
@@ -1365,7 +1494,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:44:11.124Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "350": {
       "id": 350,
@@ -1375,7 +1505,8 @@
         "water"
       ],
       "dateAdded": "2026-10-31T11:44:11.390Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "351": {
       "id": 351,
@@ -1385,7 +1516,8 @@
         "normal"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:59:45.222Z"
+      "dateAdded": "2026-12-25T12:59:45.222Z",
+      "cardLanguage": "en"
     },
     "352": {
       "id": 352,
@@ -1395,7 +1527,8 @@
         "normal"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:28:14.799Z"
+      "dateAdded": "2026-12-25T12:28:14.799Z",
+      "cardLanguage": "en"
     },
     "353": {
       "id": 353,
@@ -1405,7 +1538,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:44:11.757Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "355": {
       "id": 355,
@@ -1415,7 +1549,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:44:12.006Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "361": {
       "id": 361,
@@ -1425,7 +1560,8 @@
         "ice"
       ],
       "dateAdded": "2026-10-31T11:44:12.258Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "363": {
       "id": 363,
@@ -1436,7 +1572,8 @@
         "water"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T13:04:56.746Z"
+      "dateAdded": "2026-12-25T13:04:56.746Z",
+      "cardLanguage": "en"
     },
     "368": {
       "id": 368,
@@ -1446,7 +1583,8 @@
         "water"
       ],
       "dateAdded": "2026-10-31T11:44:12.559Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "369": {
       "id": 369,
@@ -1457,7 +1595,8 @@
         "rock"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:28:07.252Z"
+      "dateAdded": "2026-10-31T13:28:07.252Z",
+      "cardLanguage": "en"
     },
     "375": {
       "id": 375,
@@ -1468,7 +1607,8 @@
         "psychic"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:13:27.439Z"
+      "dateAdded": "2026-10-31T13:13:27.439Z",
+      "cardLanguage": "en"
     },
     "376": {
       "id": 376,
@@ -1479,7 +1619,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:44:12.861Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "379": {
       "id": 379,
@@ -1489,7 +1630,8 @@
         "steel"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T13:01:41.138Z"
+      "dateAdded": "2026-12-25T13:01:41.138Z",
+      "cardLanguage": "en"
     },
     "383": {
       "id": 383,
@@ -1499,7 +1641,8 @@
         "ground"
       ],
       "dateAdded": "2026-10-31T11:44:13.163Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "384": {
       "id": 384,
@@ -1510,7 +1653,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:13.465Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "387": {
       "id": 387,
@@ -1520,7 +1664,8 @@
         "grass"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T13:11:28.017Z"
+      "dateAdded": "2026-12-25T13:11:28.017Z",
+      "cardLanguage": "en"
     },
     "393": {
       "id": 393,
@@ -1530,7 +1675,8 @@
         "water"
       ],
       "dateAdded": "2026-10-31T11:44:13.764Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "396": {
       "id": 396,
@@ -1541,7 +1687,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:14.063Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "397": {
       "id": 397,
@@ -1552,7 +1699,8 @@
         "flying"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:58:09.505Z"
+      "dateAdded": "2026-12-25T12:58:09.505Z",
+      "cardLanguage": "en"
     },
     "398": {
       "id": 398,
@@ -1563,7 +1711,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:14.367Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "408": {
       "id": 408,
@@ -1573,7 +1722,8 @@
         "rock"
       ],
       "dateAdded": "2026-10-31T11:44:14.669Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "410": {
       "id": 410,
@@ -1584,7 +1734,8 @@
         "steel"
       ],
       "dateAdded": "2026-10-31T11:44:14.967Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "411": {
       "id": 411,
@@ -1595,7 +1746,8 @@
         "steel"
       ],
       "dateAdded": "2026-10-31T11:44:15.670Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "416": {
       "id": 416,
@@ -1606,7 +1758,8 @@
         "flying"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:24:20.507Z"
+      "dateAdded": "2026-12-25T12:24:20.507Z",
+      "cardLanguage": "en"
     },
     "418": {
       "id": 418,
@@ -1616,7 +1769,8 @@
         "water"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T13:03:15.020Z"
+      "dateAdded": "2026-12-25T13:03:15.020Z",
+      "cardLanguage": "en"
     },
     "419": {
       "id": 419,
@@ -1626,7 +1780,8 @@
         "water"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T13:05:19.279Z"
+      "dateAdded": "2026-12-25T13:05:19.279Z",
+      "cardLanguage": "en"
     },
     "429": {
       "id": 429,
@@ -1636,7 +1791,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:44:15.976Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "430": {
       "id": 430,
@@ -1647,7 +1803,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:16.272Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "436": {
       "id": 436,
@@ -1658,7 +1815,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:44:17.477Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "437": {
       "id": 437,
@@ -1669,7 +1827,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:44:17.779Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "442": {
       "id": 442,
@@ -1680,7 +1839,8 @@
         "dark"
       ],
       "dateAdded": "2026-10-31T11:44:18.037Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "443": {
       "id": 443,
@@ -1691,7 +1851,8 @@
         "ground"
       ],
       "dateAdded": "2026-10-31T11:44:18.312Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "447": {
       "id": 447,
@@ -1701,7 +1862,8 @@
         "fighting"
       ],
       "dateAdded": "2026-10-31T11:44:18.683Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "449": {
       "id": 449,
@@ -1711,7 +1873,8 @@
         "ground"
       ],
       "dateAdded": "2026-10-31T11:44:18.983Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "450": {
       "id": 450,
@@ -1721,7 +1884,8 @@
         "ground"
       ],
       "dateAdded": "2026-10-31T11:44:19.284Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "459": {
       "id": 459,
@@ -1732,7 +1896,8 @@
         "ice"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T13:03:24.805Z"
+      "dateAdded": "2026-12-25T13:03:24.805Z",
+      "cardLanguage": "en"
     },
     "466": {
       "id": 466,
@@ -1742,7 +1907,8 @@
         "electric"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T13:07:16.445Z"
+      "dateAdded": "2026-12-25T13:07:16.445Z",
+      "cardLanguage": "en"
     },
     "467": {
       "id": 467,
@@ -1752,7 +1918,8 @@
         "fire"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:33:49.207Z"
+      "dateAdded": "2026-12-25T12:33:49.207Z",
+      "cardLanguage": "en"
     },
     "468": {
       "id": 468,
@@ -1763,7 +1930,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:19.549Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "477": {
       "id": 477,
@@ -1773,7 +1941,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:44:19.886Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "479": {
       "id": 479,
@@ -1784,7 +1953,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:44:20.148Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "480": {
       "id": 480,
@@ -1794,7 +1964,8 @@
         "psychic"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:54:42.968Z"
+      "dateAdded": "2026-12-25T12:54:42.968Z",
+      "cardLanguage": "en"
     },
     "485": {
       "id": 485,
@@ -1805,7 +1976,8 @@
         "steel"
       ],
       "dateAdded": "2026-10-31T11:44:20.435Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "486": {
       "id": 486,
@@ -1815,7 +1987,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:44:20.789Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "488": {
       "id": 488,
@@ -1825,7 +1998,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:44:21.090Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "492": {
       "id": 492,
@@ -1835,7 +2009,8 @@
         "grass"
       ],
       "dateAdded": "2026-10-31T11:44:21.389Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "494": {
       "id": 494,
@@ -1846,7 +2021,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:44:21.690Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "495": {
       "id": 495,
@@ -1856,7 +2032,8 @@
         "grass"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:56:42.197Z"
+      "dateAdded": "2026-10-31T13:56:42.197Z",
+      "cardLanguage": "en"
     },
     "496": {
       "id": 496,
@@ -1866,7 +2043,8 @@
         "grass"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:56:49.546Z"
+      "dateAdded": "2026-10-31T13:56:49.546Z",
+      "cardLanguage": "en"
     },
     "498": {
       "id": 498,
@@ -1876,7 +2054,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:44:21.992Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "499": {
       "id": 499,
@@ -1887,7 +2066,8 @@
         "fighting"
       ],
       "dateAdded": "2026-10-31T11:44:22.251Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "500": {
       "id": 500,
@@ -1898,7 +2078,8 @@
         "fighting"
       ],
       "dateAdded": "2026-10-31T11:44:22.595Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "501": {
       "id": 501,
@@ -1908,7 +2089,8 @@
         "water"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:24:04.754Z"
+      "dateAdded": "2026-10-31T13:24:04.754Z",
+      "cardLanguage": "en"
     },
     "502": {
       "id": 502,
@@ -1918,7 +2100,8 @@
         "water"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:25:19.073Z"
+      "dateAdded": "2026-10-31T13:25:19.073Z",
+      "cardLanguage": "en"
     },
     "503": {
       "id": 503,
@@ -1928,7 +2111,8 @@
         "water"
       ],
       "dateAdded": "2026-10-31T11:44:22.895Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "504": {
       "id": 504,
@@ -1938,7 +2122,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:44:23.195Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "505": {
       "id": 505,
@@ -1948,7 +2133,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:44:23.498Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "507": {
       "id": 507,
@@ -1958,7 +2144,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:44:23.797Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "510": {
       "id": 510,
@@ -1968,7 +2155,8 @@
         "dark"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T13:02:05.780Z"
+      "dateAdded": "2026-12-25T13:02:05.780Z",
+      "cardLanguage": "en"
     },
     "512": {
       "id": 512,
@@ -1978,7 +2166,8 @@
         "grass"
       ],
       "dateAdded": "2026-10-31T11:44:24.100Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "513": {
       "id": 513,
@@ -1988,7 +2177,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:44:24.347Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "516": {
       "id": 516,
@@ -1998,7 +2188,8 @@
         "water"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:26:06.825Z"
+      "dateAdded": "2026-10-31T13:26:06.825Z",
+      "cardLanguage": "en"
     },
     "517": {
       "id": 517,
@@ -2008,7 +2199,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:44:24.703Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "520": {
       "id": 520,
@@ -2019,7 +2211,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:25.001Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "521": {
       "id": 521,
@@ -2030,7 +2223,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:25.305Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "522": {
       "id": 522,
@@ -2040,7 +2234,8 @@
         "electric"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:17:26.420Z"
+      "dateAdded": "2026-10-31T13:17:26.420Z",
+      "cardLanguage": "en"
     },
     "527": {
       "id": 527,
@@ -2051,7 +2246,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:25.563Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "529": {
       "id": 529,
@@ -2061,7 +2257,8 @@
         "ground"
       ],
       "dateAdded": "2026-10-31T11:44:25.810Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "532": {
       "id": 532,
@@ -2071,7 +2268,8 @@
         "fighting"
       ],
       "dateAdded": "2026-10-31T11:44:26.110Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "534": {
       "id": 534,
@@ -2081,7 +2279,8 @@
         "fighting"
       ],
       "dateAdded": "2026-10-31T11:44:26.368Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "535": {
       "id": 535,
@@ -2091,7 +2290,8 @@
         "water"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:27:42.085Z"
+      "dateAdded": "2026-10-31T13:27:42.085Z",
+      "cardLanguage": "en"
     },
     "536": {
       "id": 536,
@@ -2102,7 +2302,8 @@
         "ground"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:25:33.338Z"
+      "dateAdded": "2026-10-31T13:25:33.338Z",
+      "cardLanguage": "en"
     },
     "537": {
       "id": 537,
@@ -2113,7 +2314,8 @@
         "ground"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:27:50.603Z"
+      "dateAdded": "2026-10-31T13:27:50.603Z",
+      "cardLanguage": "en"
     },
     "538": {
       "id": 538,
@@ -2123,7 +2325,8 @@
         "fighting"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:32:11.758Z"
+      "dateAdded": "2026-12-25T12:32:11.758Z",
+      "cardLanguage": "en"
     },
     "539": {
       "id": 539,
@@ -2133,7 +2336,8 @@
         "fighting"
       ],
       "dateAdded": "2026-10-31T11:44:26.624Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "540": {
       "id": 540,
@@ -2144,7 +2348,8 @@
         "grass"
       ],
       "dateAdded": "2026-10-31T11:44:26.911Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "541": {
       "id": 541,
@@ -2155,7 +2360,8 @@
         "grass"
       ],
       "dateAdded": "2026-10-31T11:44:27.162Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "544": {
       "id": 544,
@@ -2166,7 +2372,8 @@
         "poison"
       ],
       "dateAdded": "2026-10-31T11:44:27.409Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "546": {
       "id": 546,
@@ -2177,7 +2384,8 @@
         "fairy"
       ],
       "dateAdded": "2026-10-31T11:44:27.659Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "547": {
       "id": 547,
@@ -2188,7 +2396,8 @@
         "fairy"
       ],
       "dateAdded": "2026-10-31T11:44:28.013Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "548": {
       "id": 548,
@@ -2198,7 +2407,8 @@
         "grass"
       ],
       "dateAdded": "2026-10-31T11:44:28.279Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "549": {
       "id": 549,
@@ -2208,7 +2418,8 @@
         "grass"
       ],
       "dateAdded": "2026-10-31T11:44:28.527Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "551": {
       "id": 551,
@@ -2219,7 +2430,8 @@
         "dark"
       ],
       "dateAdded": "2026-10-31T11:44:28.817Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "552": {
       "id": 552,
@@ -2230,7 +2442,8 @@
         "dark"
       ],
       "dateAdded": "2026-10-31T11:44:29.120Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "553": {
       "id": 553,
@@ -2241,7 +2454,8 @@
         "dark"
       ],
       "dateAdded": "2026-10-31T11:44:29.822Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "554": {
       "id": 554,
@@ -2251,7 +2465,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:44:30.122Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "555": {
       "id": 555,
@@ -2261,7 +2476,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:44:30.418Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "556": {
       "id": 556,
@@ -2271,7 +2487,8 @@
         "grass"
       ],
       "dateAdded": "2026-10-31T11:44:30.724Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "557": {
       "id": 557,
@@ -2282,7 +2499,8 @@
         "rock"
       ],
       "dateAdded": "2026-10-31T11:44:31.025Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "558": {
       "id": 558,
@@ -2293,7 +2511,8 @@
         "rock"
       ],
       "dateAdded": "2026-10-31T11:44:31.326Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "559": {
       "id": 559,
@@ -2304,7 +2523,8 @@
         "fighting"
       ],
       "dateAdded": "2026-10-31T11:44:31.627Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "563": {
       "id": 563,
@@ -2314,7 +2534,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:44:31.928Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "564": {
       "id": 564,
@@ -2325,7 +2546,8 @@
         "rock"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:24:26.455Z"
+      "dateAdded": "2026-10-31T13:24:26.455Z",
+      "cardLanguage": "en"
     },
     "565": {
       "id": 565,
@@ -2336,7 +2558,8 @@
         "rock"
       ],
       "dateAdded": "2026-10-31T11:44:32.228Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "567": {
       "id": 567,
@@ -2347,7 +2570,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:32.530Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "568": {
       "id": 568,
@@ -2357,7 +2581,8 @@
         "poison"
       ],
       "dateAdded": "2026-10-31T11:44:32.830Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "570": {
       "id": 570,
@@ -2367,7 +2592,8 @@
         "dark"
       ],
       "dateAdded": "2026-10-31T11:44:33.132Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "571": {
       "id": 571,
@@ -2377,7 +2603,8 @@
         "dark"
       ],
       "dateAdded": "2026-10-31T11:44:33.433Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "573": {
       "id": 573,
@@ -2387,7 +2614,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:44:33.730Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "574": {
       "id": 574,
@@ -2397,7 +2625,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:44:34.035Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "575": {
       "id": 575,
@@ -2407,7 +2636,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:44:34.336Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "576": {
       "id": 576,
@@ -2417,7 +2647,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:44:34.637Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "578": {
       "id": 578,
@@ -2427,7 +2658,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:44:34.939Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "580": {
       "id": 580,
@@ -2438,7 +2670,8 @@
         "flying"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:26:41.536Z"
+      "dateAdded": "2026-10-31T13:26:41.536Z",
+      "cardLanguage": "en"
     },
     "582": {
       "id": 582,
@@ -2448,7 +2681,8 @@
         "ice"
       ],
       "dateAdded": "2026-10-31T11:44:35.239Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "583": {
       "id": 583,
@@ -2458,7 +2692,8 @@
         "ice"
       ],
       "dateAdded": "2026-10-31T11:44:35.496Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "584": {
       "id": 584,
@@ -2468,7 +2703,8 @@
         "ice"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:25:05.604Z"
+      "dateAdded": "2026-10-31T13:25:05.604Z",
+      "cardLanguage": "en"
     },
     "585": {
       "id": 585,
@@ -2479,7 +2715,8 @@
         "grass"
       ],
       "dateAdded": "2026-10-31T11:44:35.743Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "586": {
       "id": 586,
@@ -2490,7 +2727,8 @@
         "grass"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:56:12.183Z"
+      "dateAdded": "2026-10-31T13:56:12.183Z",
+      "cardLanguage": "en"
     },
     "587": {
       "id": 587,
@@ -2501,7 +2739,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:36.003Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "588": {
       "id": 588,
@@ -2511,7 +2750,8 @@
         "bug"
       ],
       "dateAdded": "2026-10-31T11:44:36.333Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "589": {
       "id": 589,
@@ -2522,7 +2762,8 @@
         "steel"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:16:20.520Z"
+      "dateAdded": "2026-10-31T13:16:20.520Z",
+      "cardLanguage": "en"
     },
     "590": {
       "id": 590,
@@ -2533,7 +2774,8 @@
         "poison"
       ],
       "dateAdded": "2026-10-31T11:44:36.645Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "592": {
       "id": 592,
@@ -2544,7 +2786,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:44:36.946Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "595": {
       "id": 595,
@@ -2555,7 +2798,8 @@
         "electric"
       ],
       "dateAdded": "2026-10-31T11:44:37.246Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "596": {
       "id": 596,
@@ -2566,7 +2810,8 @@
         "electric"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:17:44.821Z"
+      "dateAdded": "2026-10-31T13:17:44.821Z",
+      "cardLanguage": "en"
     },
     "597": {
       "id": 597,
@@ -2577,7 +2822,8 @@
         "steel"
       ],
       "dateAdded": "2026-10-31T11:44:37.546Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "598": {
       "id": 598,
@@ -2588,7 +2834,8 @@
         "steel"
       ],
       "dateAdded": "2026-10-31T11:44:37.847Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "599": {
       "id": 599,
@@ -2598,7 +2845,8 @@
         "steel"
       ],
       "dateAdded": "2026-10-31T11:44:38.147Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "600": {
       "id": 600,
@@ -2608,7 +2856,8 @@
         "steel"
       ],
       "dateAdded": "2026-10-31T11:44:38.450Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "601": {
       "id": 601,
@@ -2618,7 +2867,8 @@
         "steel"
       ],
       "dateAdded": "2026-10-31T11:44:38.708Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "602": {
       "id": 602,
@@ -2628,7 +2878,8 @@
         "electric"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:17:58.503Z"
+      "dateAdded": "2026-10-31T13:17:58.503Z",
+      "cardLanguage": "en"
     },
     "603": {
       "id": 603,
@@ -2638,7 +2889,8 @@
         "electric"
       ],
       "dateAdded": "2026-10-31T11:44:38.962Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "604": {
       "id": 604,
@@ -2648,7 +2900,8 @@
         "electric"
       ],
       "dateAdded": "2026-10-31T11:44:39.251Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "605": {
       "id": 605,
@@ -2658,7 +2911,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:44:39.555Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "606": {
       "id": 606,
@@ -2668,7 +2922,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:44:39.856Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "607": {
       "id": 607,
@@ -2679,7 +2934,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:44:40.158Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "609": {
       "id": 609,
@@ -2690,7 +2946,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:44:40.410Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "613": {
       "id": 613,
@@ -2700,7 +2957,8 @@
         "ice"
       ],
       "dateAdded": "2026-10-31T11:44:40.664Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "614": {
       "id": 614,
@@ -2710,7 +2968,8 @@
         "ice"
       ],
       "dateAdded": "2026-10-31T11:44:40.927Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "615": {
       "id": 615,
@@ -2720,7 +2979,8 @@
         "ice"
       ],
       "dateAdded": "2026-10-31T11:44:41.182Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "616": {
       "id": 616,
@@ -2730,7 +2990,8 @@
         "bug"
       ],
       "dateAdded": "2026-10-31T11:44:41.459Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "617": {
       "id": 617,
@@ -2740,7 +3001,8 @@
         "bug"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:58:01.647Z"
+      "dateAdded": "2026-10-31T13:58:01.647Z",
+      "cardLanguage": "en"
     },
     "618": {
       "id": 618,
@@ -2751,7 +3013,8 @@
         "electric"
       ],
       "dateAdded": "2026-10-31T11:44:41.763Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "619": {
       "id": 619,
@@ -2761,7 +3024,8 @@
         "fighting"
       ],
       "dateAdded": "2026-10-31T11:44:42.064Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "622": {
       "id": 622,
@@ -2772,7 +3036,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:44:42.364Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "623": {
       "id": 623,
@@ -2783,7 +3048,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:44:42.612Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "624": {
       "id": 624,
@@ -2794,7 +3060,8 @@
         "steel"
       ],
       "dateAdded": "2026-10-31T11:44:42.877Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "625": {
       "id": 625,
@@ -2805,7 +3072,8 @@
         "steel"
       ],
       "dateAdded": "2026-10-31T11:44:43.168Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "627": {
       "id": 627,
@@ -2816,7 +3084,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:43.417Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "628": {
       "id": 628,
@@ -2827,7 +3096,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:43.666Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "629": {
       "id": 629,
@@ -2838,7 +3108,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:43.924Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "632": {
       "id": 632,
@@ -2849,7 +3120,8 @@
         "steel"
       ],
       "dateAdded": "2026-10-31T11:44:44.272Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "633": {
       "id": 633,
@@ -2860,7 +3132,8 @@
         "dragon"
       ],
       "dateAdded": "2026-10-31T11:44:44.573Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "637": {
       "id": 637,
@@ -2871,7 +3144,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:44:44.875Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "638": {
       "id": 638,
@@ -2882,7 +3156,8 @@
         "fighting"
       ],
       "dateAdded": "2026-10-31T11:44:45.175Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "639": {
       "id": 639,
@@ -2893,7 +3168,8 @@
         "fighting"
       ],
       "dateAdded": "2026-10-31T11:44:45.476Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "640": {
       "id": 640,
@@ -2904,7 +3180,8 @@
         "fighting"
       ],
       "dateAdded": "2026-10-31T11:44:45.774Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "641": {
       "id": 641,
@@ -2914,7 +3191,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:46.037Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "642": {
       "id": 642,
@@ -2925,7 +3203,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:46.285Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "643": {
       "id": 643,
@@ -2936,7 +3215,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:44:46.581Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "644": {
       "id": 644,
@@ -2947,7 +3227,8 @@
         "electric"
       ],
       "dateAdded": "2026-10-31T11:44:46.883Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "645": {
       "id": 645,
@@ -2958,7 +3239,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:47.185Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "652": {
       "id": 652,
@@ -2969,7 +3251,8 @@
         "fighting"
       ],
       "dateAdded": "2026-10-31T11:44:47.482Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "655": {
       "id": 655,
@@ -2980,7 +3263,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:44:47.784Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "661": {
       "id": 661,
@@ -2991,7 +3275,8 @@
         "flying"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:25:36.955Z"
+      "dateAdded": "2026-12-25T12:25:36.955Z",
+      "cardLanguage": "en"
     },
     "662": {
       "id": 662,
@@ -3002,7 +3287,8 @@
         "flying"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:51:37.651Z"
+      "dateAdded": "2026-12-25T12:51:37.651Z",
+      "cardLanguage": "en"
     },
     "664": {
       "id": 664,
@@ -3012,7 +3298,8 @@
         "bug"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:53:06.479Z"
+      "dateAdded": "2026-10-31T13:53:06.479Z",
+      "cardLanguage": "en"
     },
     "665": {
       "id": 665,
@@ -3022,7 +3309,8 @@
         "bug"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T13:12:06.316Z"
+      "dateAdded": "2026-12-25T13:12:06.316Z",
+      "cardLanguage": "en"
     },
     "667": {
       "id": 667,
@@ -3033,7 +3321,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:44:48.091Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "683": {
       "id": 683,
@@ -3043,7 +3332,8 @@
         "fairy"
       ],
       "dateAdded": "2026-10-31T11:44:48.386Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "686": {
       "id": 686,
@@ -3054,7 +3344,8 @@
         "psychic"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:21:41.769Z"
+      "dateAdded": "2026-12-25T12:21:41.769Z",
+      "cardLanguage": "en"
     },
     "693": {
       "id": 693,
@@ -3064,7 +3355,8 @@
         "water"
       ],
       "dateAdded": "2026-10-31T11:44:48.687Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "694": {
       "id": 694,
@@ -3075,7 +3367,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:44:48.977Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "695": {
       "id": 695,
@@ -3086,7 +3379,8 @@
         "normal"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:58:56.423Z"
+      "dateAdded": "2026-12-25T12:58:56.423Z",
+      "cardLanguage": "en"
     },
     "698": {
       "id": 698,
@@ -3097,7 +3391,8 @@
         "ice"
       ],
       "dateAdded": "2026-10-31T11:44:49.290Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "700": {
       "id": 700,
@@ -3107,7 +3402,8 @@
         "fairy"
       ],
       "dateAdded": "2026-10-31T11:44:49.589Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "703": {
       "id": 703,
@@ -3118,7 +3414,8 @@
         "fairy"
       ],
       "dateAdded": "2026-10-31T11:44:49.891Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "707": {
       "id": 707,
@@ -3129,7 +3426,8 @@
         "fairy"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:16:31.187Z"
+      "dateAdded": "2026-10-31T13:16:31.187Z",
+      "cardLanguage": "en"
     },
     "709": {
       "id": 709,
@@ -3140,7 +3438,8 @@
         "grass"
       ],
       "dateAdded": "2026-10-31T11:44:50.192Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "714": {
       "id": 714,
@@ -3151,7 +3450,8 @@
         "dragon"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:56:19.499Z"
+      "dateAdded": "2026-12-25T12:56:19.499Z",
+      "cardLanguage": "en"
     },
     "715": {
       "id": 715,
@@ -3162,7 +3462,8 @@
         "dragon"
       ],
       "dateAdded": "2026-10-31T11:44:50.491Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "720": {
       "id": 720,
@@ -3173,7 +3474,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:44:50.793Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "729": {
       "id": 729,
@@ -3183,7 +3485,8 @@
         "water"
       ],
       "dateAdded": "2026-10-31T11:44:51.095Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "730": {
       "id": 730,
@@ -3194,7 +3497,8 @@
         "fairy"
       ],
       "dateAdded": "2026-10-31T11:44:51.394Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "732": {
       "id": 732,
@@ -3205,7 +3509,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:51.697Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "736": {
       "id": 736,
@@ -3215,7 +3520,8 @@
         "bug"
       ],
       "dateAdded": "2026-10-31T11:44:52.000Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "737": {
       "id": 737,
@@ -3226,7 +3532,8 @@
         "electric"
       ],
       "dateAdded": "2026-10-31T11:44:52.300Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "738": {
       "id": 738,
@@ -3237,7 +3544,8 @@
         "electric"
       ],
       "dateAdded": "2026-10-31T11:44:52.601Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "745": {
       "id": 745,
@@ -3247,7 +3555,8 @@
         "rock"
       ],
       "dateAdded": "2026-10-31T11:44:52.909Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "753": {
       "id": 753,
@@ -3257,7 +3566,8 @@
         "grass"
       ],
       "dateAdded": "2026-10-31T11:44:53.207Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "757": {
       "id": 757,
@@ -3268,7 +3578,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:44:53.506Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "773": {
       "id": 773,
@@ -3278,7 +3589,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:44:53.757Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "776": {
       "id": 776,
@@ -3289,7 +3601,8 @@
         "dragon"
       ],
       "dateAdded": "2026-10-31T11:44:54.014Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "778": {
       "id": 778,
@@ -3300,7 +3613,8 @@
         "fairy"
       ],
       "dateAdded": "2026-10-31T11:44:54.308Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "780": {
       "id": 780,
@@ -3311,7 +3625,8 @@
         "dragon"
       ],
       "dateAdded": "2026-10-31T11:44:54.610Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "785": {
       "id": 785,
@@ -3322,7 +3637,8 @@
         "fairy"
       ],
       "dateAdded": "2026-10-31T11:44:54.909Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "801": {
       "id": 801,
@@ -3333,7 +3649,8 @@
         "fairy"
       ],
       "dateAdded": "2026-10-31T11:44:55.210Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "813": {
       "id": 813,
@@ -3343,7 +3660,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:44:55.509Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "814": {
       "id": 814,
@@ -3353,7 +3671,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:44:55.811Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "815": {
       "id": 815,
@@ -3363,7 +3682,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:44:56.112Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "817": {
       "id": 817,
@@ -3373,7 +3693,8 @@
         "water"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:28:31.119Z"
+      "dateAdded": "2026-10-31T13:28:31.119Z",
+      "cardLanguage": "en"
     },
     "818": {
       "id": 818,
@@ -3383,7 +3704,8 @@
         "water"
       ],
       "cardRarity": "reverse-holo",
-      "dateAdded": "2026-10-31T13:28:35.002Z"
+      "dateAdded": "2026-10-31T13:28:35.002Z",
+      "cardLanguage": "en"
     },
     "822": {
       "id": 822,
@@ -3393,7 +3715,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:44:56.362Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "837": {
       "id": 837,
@@ -3403,7 +3726,8 @@
         "rock"
       ],
       "dateAdded": "2026-10-31T11:44:56.623Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "839": {
       "id": 839,
@@ -3414,7 +3738,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:44:56.918Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "840": {
       "id": 840,
@@ -3425,7 +3750,8 @@
         "dragon"
       ],
       "dateAdded": "2026-10-31T11:44:57.223Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "843": {
       "id": 843,
@@ -3435,7 +3761,8 @@
         "ground"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T13:08:32.711Z"
+      "dateAdded": "2026-12-25T13:08:32.711Z",
+      "cardLanguage": "en"
     },
     "849": {
       "id": 849,
@@ -3446,7 +3773,8 @@
         "poison"
       ],
       "dateAdded": "2026-10-31T11:44:57.469Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "850": {
       "id": 850,
@@ -3457,7 +3785,8 @@
         "bug"
       ],
       "dateAdded": "2026-10-31T11:44:57.776Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "853": {
       "id": 853,
@@ -3467,7 +3796,8 @@
         "fighting"
       ],
       "dateAdded": "2026-10-31T11:44:58.047Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "862": {
       "id": 862,
@@ -3478,7 +3808,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:44:58.322Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "872": {
       "id": 872,
@@ -3489,7 +3820,8 @@
         "bug"
       ],
       "dateAdded": "2026-10-31T11:44:58.654Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "873": {
       "id": 873,
@@ -3500,7 +3832,8 @@
         "bug"
       ],
       "dateAdded": "2026-10-31T11:44:58.918Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "884": {
       "id": 884,
@@ -3511,7 +3844,8 @@
         "dragon"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:55:56.594Z"
+      "dateAdded": "2026-12-25T12:55:56.594Z",
+      "cardLanguage": "en"
     },
     "885": {
       "id": 885,
@@ -3522,7 +3856,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:44:59.224Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "886": {
       "id": 886,
@@ -3533,7 +3868,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:44:59.480Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "888": {
       "id": 888,
@@ -3543,7 +3879,8 @@
         "fairy"
       ],
       "dateAdded": "2026-10-31T11:44:59.739Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "890": {
       "id": 890,
@@ -3554,7 +3891,8 @@
         "dragon"
       ],
       "dateAdded": "2026-10-31T11:45:00.025Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "893": {
       "id": 893,
@@ -3565,7 +3903,8 @@
         "grass"
       ],
       "dateAdded": "2026-10-31T11:45:00.325Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "897": {
       "id": 897,
@@ -3575,7 +3914,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:45:00.627Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "901": {
       "id": 901,
@@ -3586,7 +3926,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:45:00.928Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "909": {
       "id": 909,
@@ -3596,7 +3937,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:45:01.229Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "917": {
       "id": 917,
@@ -3606,7 +3948,8 @@
         "bug"
       ],
       "dateAdded": "2026-10-31T11:45:01.531Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "918": {
       "id": 918,
@@ -3616,7 +3959,8 @@
         "bug"
       ],
       "dateAdded": "2026-10-31T11:45:01.832Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "928": {
       "id": 928,
@@ -3627,7 +3971,8 @@
         "normal"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T12:53:04.719Z"
+      "dateAdded": "2026-12-25T12:53:04.719Z",
+      "cardLanguage": "en"
     },
     "935": {
       "id": 935,
@@ -3637,7 +3982,8 @@
         "fire"
       ],
       "dateAdded": "2026-10-31T11:45:02.134Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "936": {
       "id": 936,
@@ -3648,7 +3994,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:45:02.433Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "941": {
       "id": 941,
@@ -3659,7 +4006,8 @@
         "flying"
       ],
       "dateAdded": "2026-10-31T11:45:02.737Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "943": {
       "id": 943,
@@ -3669,7 +4017,8 @@
         "dark"
       ],
       "dateAdded": "2026-10-31T11:45:03.046Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "944": {
       "id": 944,
@@ -3680,7 +4029,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:45:03.336Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "945": {
       "id": 945,
@@ -3691,7 +4041,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:45:03.640Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "956": {
       "id": 956,
@@ -3701,7 +4052,8 @@
         "psychic"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-12-25T13:06:52.418Z"
+      "dateAdded": "2026-12-25T13:06:52.418Z",
+      "cardLanguage": "en"
     },
     "958": {
       "id": 958,
@@ -3712,7 +4064,8 @@
         "steel"
       ],
       "dateAdded": "2026-10-31T11:45:03.939Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "962": {
       "id": 962,
@@ -3723,7 +4076,8 @@
         "dark"
       ],
       "dateAdded": "2026-10-31T11:45:04.241Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "963": {
       "id": 963,
@@ -3733,7 +4087,8 @@
         "water"
       ],
       "cardRarity": "normal",
-      "dateAdded": "2026-10-31T13:29:01.401Z"
+      "dateAdded": "2026-10-31T13:29:01.401Z",
+      "cardLanguage": "en"
     },
     "965": {
       "id": 965,
@@ -3744,7 +4099,8 @@
         "poison"
       ],
       "dateAdded": "2026-10-31T11:45:04.542Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "967": {
       "id": 967,
@@ -3755,7 +4111,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:45:04.843Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "972": {
       "id": 972,
@@ -3765,7 +4122,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:45:05.142Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "979": {
       "id": 979,
@@ -3776,7 +4134,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:45:05.445Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "983": {
       "id": 983,
@@ -3787,7 +4146,8 @@
         "steel"
       ],
       "dateAdded": "2026-10-31T11:45:05.701Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "999": {
       "id": 999,
@@ -3797,7 +4157,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:45:06.046Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "1000": {
       "id": 1000,
@@ -3808,7 +4169,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:45:06.345Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "1002": {
       "id": 1002,
@@ -3819,7 +4181,8 @@
         "ice"
       ],
       "dateAdded": "2026-10-31T11:45:06.603Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "1005": {
       "id": 1005,
@@ -3830,7 +4193,8 @@
         "dark"
       ],
       "dateAdded": "2026-10-31T11:45:06.856Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "1007": {
       "id": 1007,
@@ -3841,7 +4205,8 @@
         "dragon"
       ],
       "dateAdded": "2026-10-31T11:45:07.150Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "1008": {
       "id": 1008,
@@ -3852,7 +4217,8 @@
         "dragon"
       ],
       "dateAdded": "2026-10-31T11:45:07.451Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "1013": {
       "id": 1013,
@@ -3863,7 +4229,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:45:07.752Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "1014": {
       "id": 1014,
@@ -3874,7 +4241,8 @@
         "fighting"
       ],
       "dateAdded": "2026-10-31T11:45:08.077Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "1015": {
       "id": 1015,
@@ -3885,7 +4253,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:45:08.756Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "1018": {
       "id": 1018,
@@ -3896,7 +4265,8 @@
         "dragon"
       ],
       "dateAdded": "2026-10-31T11:45:09.056Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "1022": {
       "id": 1022,
@@ -3907,7 +4277,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:45:09.358Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "1023": {
       "id": 1023,
@@ -3918,7 +4289,8 @@
         "psychic"
       ],
       "dateAdded": "2026-10-31T11:45:09.657Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "1024": {
       "id": 1024,
@@ -3928,7 +4300,8 @@
         "normal"
       ],
       "dateAdded": "2026-10-31T11:45:09.922Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     },
     "1025": {
       "id": 1025,
@@ -3939,7 +4312,8 @@
         "ghost"
       ],
       "dateAdded": "2026-10-31T11:45:10.193Z",
-      "cardRarity": "holo"
+      "cardRarity": "holo",
+      "cardLanguage": "en"
     }
   }
 }
