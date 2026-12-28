@@ -51,7 +51,9 @@
     </header>
 
     <!-- Main Toolbar -->
-    <section class="toolbar-section">
+    <details class="toolbar-section" open>
+      <summary class="toolbar-section-summary"><span>🧰 Input Kartu & Hunting</span><span class="collapse-indicator" aria-hidden="true"></span></summary>
+      <div class="toolbar-content">
       <!-- Input Card Box -->
       <div class="tool-card add-card-box">
         <h3><span class="icon">➕</span> Input Kartu Baru</h3>
@@ -72,6 +74,16 @@
               <option value="reverse-holo">🌈 Reverse Holo</option>
               <option value="normal">⚪ Biasa (Non-Holo / Regular)</option>
               <option value="secret-rare">🌟 Secret / Ultra Rare (Full Art)</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="poke-language-select">Bahasa kartu:</label>
+            <select id="poke-language-select" class="custom-select">
+              <option value="en" selected>🇬🇧 English</option>
+              <option value="id">🇮🇩 Bahasa Indonesia</option>
+              <option value="ja">🇯🇵 日本語</option>
+              <option value="zh">🇨🇳 中文</option>
             </select>
           </div>
 
@@ -113,7 +125,8 @@
           </div>
         </div>
       </div>
-    </section>
+      </div>
+    </details>
 
     <!-- Binder Navigation & Filters Bar -->
     <section class="binder-controls">
@@ -131,12 +144,13 @@
       </div>
 
       <div class="view-filter-bar">
-        <div class="jump-box">
-          <label for="jump-page-input">Loncat Halaman / No:</label>
-          <input type="number" id="jump-page-input" min="1" placeholder="Hal # / No #">
-          <button id="btn-jump" class="btn micro secondary">Pergi</button>
-        </div>
-
+        <form class="pokemon-search-box" id="pokemon-search-form">
+          <label for="pokemon-search-input">Cari Pokémon:</label>
+          <div class="pokemon-search-controls">
+            <input type="search" id="pokemon-search-input" placeholder="Nama atau nomor Pokédex" autocomplete="off">
+            <button type="submit" class="btn micro secondary">Cari</button>
+          </div>
+        </form>
         <div class="filter-toggles">
           <button id="filter-all" class="toggle-btn active" data-filter="all">Semua (#1-1025)</button>
           <button id="filter-owned" class="toggle-btn" data-filter="owned">Terkoleksi Saja</button>
@@ -236,10 +250,37 @@
           </select>
         </div>
 
+        <div class="form-group" style="margin-bottom: 12px;">
+          <label for="batch-language-select" style="font-size: 0.85rem; font-weight: 600; color: var(--text-muted); display: block; margin-bottom: 6px;">
+            Bahasa untuk Semua Kartu:
+          </label>
+          <select id="batch-language-select" class="custom-select" style="width: 100%;">
+            <option value="en" selected>🇬🇧 English</option>
+            <option value="id">🇮🇩 Bahasa Indonesia</option>
+            <option value="ja">🇯🇵 日本語</option>
+            <option value="zh">🇨🇳 中文</option>
+          </select>
+        </div>
+
         <textarea id="batch-input-area" rows="4" placeholder="Contoh: 1, 4, 7, 25, 133, 143, 150-155" class="batch-textarea"></textarea>
         <div class="batch-actions" style="margin-top: 12px;">
           <button id="btn-process-batch" class="btn primary">Proses & Tambahkan ke Binder</button>
           <span id="batch-status-msg" class="batch-msg"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirmation dialog for replacing existing binder cards -->
+  <div id="replace-confirm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="replace-confirm-title" aria-describedby="replace-confirm-message">
+    <div class="modal-dialog replace-confirm-dialog">
+      <div class="replace-confirm-icon" id="replace-confirm-icon" aria-hidden="true">↻</div>
+      <div class="replace-confirm-content">
+        <h2 id="replace-confirm-title">Kartu sudah ada</h2>
+        <p id="replace-confirm-message" class="modal-desc"></p>
+        <div class="replace-confirm-actions">
+          <button id="btn-cancel-replace" class="btn secondary">Batalkan</button>
+          <button id="btn-confirm-replace" class="btn primary">Timpa kartu</button>
         </div>
       </div>
     </div>

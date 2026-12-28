@@ -7,6 +7,12 @@ const GITHUB_SETTINGS_KEY = 'pokebinder_gh_encrypted_config_v1';
 const TOTAL_POKEMON = 1025;
 const CARDS_PER_PAGE = 9;
 const TOTAL_PAGES = Math.ceil(TOTAL_POKEMON / CARDS_PER_PAGE); // 114 pages
+const CARD_LANGUAGES = {
+  id: { short: 'ID', label: 'Bahasa Indonesia' },
+  en: { short: 'EN', label: 'English' },
+  ja: { short: 'JP', label: 'Bahasa Jepang' },
+  zh: { short: 'ZH', label: 'Bahasa China' }
+};
 
 // Generations metadata for easy filtering during hunting/shopping
 const GENERATIONS = [
@@ -40,6 +46,8 @@ let appState = {
   currentFileSha: null, // GitHub API requires sha when updating existing file
   isGitHubConnected: false
 };
+let lastRenderedPage = null;
+let replaceConfirmResolver = null;
 
 // DOM Elements
 const el = {
@@ -59,6 +67,7 @@ const el = {
   addForm: document.getElementById('add-pokemon-form'),
   pokeIdInput: document.getElementById('poke-id-input'),
   pokeRaritySelect: document.getElementById('poke-rarity-select'),
+  pokeLanguageSelect: document.getElementById('poke-language-select'),
   btnPreview: document.getElementById('btn-preview'),
   quickPreview: document.getElementById('quick-preview'),
   previewImg: document.getElementById('preview-img'),
@@ -70,8 +79,8 @@ const el = {
   btnPrevPage: document.getElementById('btn-prev-page'),
   btnNextPage: document.getElementById('btn-next-page'),
   btnLastPage: document.getElementById('btn-last-page'),
-  jumpPageInput: document.getElementById('jump-page-input'),
-  btnJump: document.getElementById('btn-jump'),
+  pokemonSearchForm: document.getElementById('pokemon-search-form'),
+  pokemonSearchInput: document.getElementById('pokemon-search-input'),
 
   // Filters
   filterButtons: document.querySelectorAll('.toggle-btn'),
@@ -96,9 +105,18 @@ const el = {
   btnOpenBatchModal: document.getElementById('btn-open-batch-modal'),
   btnCloseBatchModal: document.getElementById('btn-close-batch-modal'),
   batchRaritySelect: document.getElementById('batch-rarity-select'),
+  batchLanguageSelect: document.getElementById('batch-language-select'),
   batchInputArea: document.getElementById('batch-input-area'),
   btnProcessBatch: document.getElementById('btn-process-batch'),
   batchStatusMsg: document.getElementById('batch-status-msg'),
+
+  // Replace confirmation dialog
+  replaceConfirmModal: document.getElementById('replace-confirm-modal'),
+  replaceConfirmTitle: document.getElementById('replace-confirm-title'),
+  replaceConfirmMessage: document.getElementById('replace-confirm-message'),
+  replaceConfirmIcon: document.getElementById('replace-confirm-icon'),
+  btnCancelReplace: document.getElementById('btn-cancel-replace'),
+  btnConfirmReplace: document.getElementById('btn-confirm-replace'),
 
   // GitHub Settings & Sync Modal
   settingsModal: document.getElementById('settings-modal'),
@@ -321,7 +339,7 @@ async function pullDataFromGitHub(silent = false) {
     // Ambil object kartu (bisa berformat { owned: {...} } atau langsung map)
     const cards = jsonParsed.owned ? jsonParsed.owned : jsonParsed;
     if (typeof cards === 'object' && cards !== null) {
-      appState.ownedCards = cards;
+      appState.ownedCards = normalizeOwnedCards(cards);
       saveDataToLocalStorage();
       updateStats();
       renderBinderPage();
@@ -515,14 +533,60 @@ async function fetchPokemonData(id) {
   }
 }
 
+async function searchPokemonAndOpen(query) {
+  const cleaned = query.trim().replace(/^#/, '');
+  if (!cleaned) return;
+
+  try {
+    let pokemon;
+    if (/^\d+$/.test(cleaned)) {
+      const id = Number(cleaned);
+      if (id < 1 || id > TOTAL_POKEMON) throw new Error('Nomor harus antara 1 dan ' + TOTAL_POKEMON);
+      pokemon = await fetchPokemonData(id);
+    } else {
+      const slug = encodeURIComponent(cleaned.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[.']/g, '').replace(/\s+/g, '-'));
+      const response = await fetch(`https://pokeapi.co/api/v2/pokemon/${slug}`);
+      if (!response.ok) throw new Error('Pokémon tidak ditemukan. Coba nama bahasa Inggris atau nomor Pokédex.');
+      const data = await response.json();
+      if (data.id > TOTAL_POKEMON) throw new Error('Nomor Pokémon berada di luar rentang binder (#1–' + TOTAL_POKEMON + ').');
+      pokemon = { id: data.id, name: data.name };
+    }
+
+    if (appState.filterMode !== 'all') {
+      appState.filterMode = 'all';
+      el.filterButtons.forEach(button => button.classList.toggle('active', button.dataset.filter === 'all'));
+    }
+    appState.currentPage = Math.ceil(pokemon.id / CARDS_PER_PAGE);
+    await renderBinderPage();
+    const slot = el.pocketGrid.querySelector(`[data-id="${pokemon.id}"]`);
+    slot?.classList.add('search-hit');
+    slot?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    showToast(`Menemukan #${pokemon.id} ${pokemon.name}`);
+  } catch (error) {
+    showToast(error.message || 'Pencarian Pokémon gagal. Periksa koneksi internet.');
+  }
+}
+
 // --- Persistence with JSON & LocalStorage ---
+function getCardLanguageInfo(language) {
+  return CARD_LANGUAGES[language] || CARD_LANGUAGES.en;
+}
+
+function normalizeOwnedCards(cards) {
+  return Object.fromEntries(Object.entries(cards).map(([id, card]) => [
+    id,
+    { ...card, cardLanguage: CARD_LANGUAGES[card?.cardLanguage] ? card.cardLanguage : 'en' }
+  ]));
+}
+
 function loadDataFromLocalStorage() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
       if (typeof parsed === 'object' && parsed !== null) {
-        appState.ownedCards = parsed;
+        appState.ownedCards = normalizeOwnedCards(parsed);
+        saveDataToLocalStorage();
       }
     }
   } catch (e) {
@@ -563,7 +627,7 @@ function importDataFromJSON(file) {
       const importedData = JSON.parse(e.target.result);
       const cards = importedData.owned ? importedData.owned : importedData;
       if (typeof cards === 'object' && cards !== null) {
-        appState.ownedCards = cards;
+        appState.ownedCards = normalizeOwnedCards(cards);
         saveDataToLocalStorage();
         updateStats();
         renderBinderPage();
@@ -622,6 +686,69 @@ function showToast(message) {
   }, 3500);
 }
 
+function showReplaceConfirmation(title, message, confirmLabel = 'Konfirmasi', icon = '↻') {
+  el.replaceConfirmTitle.textContent = title;
+  el.replaceConfirmMessage.textContent = message;
+  el.replaceConfirmIcon.textContent = icon;
+  el.btnConfirmReplace.textContent = confirmLabel;
+  el.replaceConfirmModal.classList.remove('hidden');
+  el.btnConfirmReplace.focus();
+
+  return new Promise(resolve => {
+    replaceConfirmResolver = resolve;
+  });
+}
+
+function closeReplaceConfirmation(shouldReplace) {
+  el.replaceConfirmModal.classList.add('hidden');
+  if (replaceConfirmResolver) {
+    replaceConfirmResolver(shouldReplace);
+    replaceConfirmResolver = null;
+  }
+}
+
+function createBinderPageOverlay(direction) {
+  const sheet = el.pocketGrid.closest('.binder-sheet');
+  const frame = sheet?.closest('.binder-leather-frame');
+  if (!sheet || !frame) return null;
+
+  frame.querySelector('.binder-page-turn-overlay')?.remove();
+  const sheetRect = sheet.getBoundingClientRect();
+  const frameRect = frame.getBoundingClientRect();
+  const overlay = sheet.cloneNode(true);
+  overlay.removeAttribute('id');
+  overlay.querySelectorAll('[id]').forEach(node => node.removeAttribute('id'));
+  overlay.querySelectorAll('button, input, [tabindex]').forEach(node => {
+    node.tabIndex = -1;
+    if (node.matches('button, input')) node.disabled = true;
+  });
+  overlay.classList.remove('page-turn-next', 'page-turn-prev');
+  overlay.classList.add('binder-page-turn-overlay', `turn-${direction}`);
+  overlay.setAttribute('aria-hidden', 'true');
+  overlay.style.top = `${sheetRect.top - frameRect.top - frame.clientTop}px`;
+  overlay.style.left = `${sheetRect.left - frameRect.left - frame.clientLeft}px`;
+  overlay.style.width = `${sheetRect.width}px`;
+  overlay.style.height = `${sheetRect.height}px`;
+  frame.appendChild(overlay);
+  return overlay;
+}
+
+function animateBinderPageTurn(direction) {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const overlay = createBinderPageOverlay(direction);
+  if (!overlay) return;
+  overlay.classList.add('auto-turn');
+  window.setTimeout(() => overlay.remove(), 760);
+}
+
+function settleBinderPageTurn(overlay, direction, shouldTurn) {
+  if (!overlay) return;
+  overlay.classList.add('settling');
+  const angle = shouldTurn ? (direction === 'forward' ? -180 : 180) : 0;
+  overlay.style.transform = `rotateY(${angle}deg) translateZ(0)`;
+  window.setTimeout(() => overlay.remove(), 390);
+}
+
 // Helper: ambil list item yang sesuai dengan filter aktif saat ini
 function getFilteredCardItems() {
   const mode = appState.filterMode; // 'all', 'owned', 'missing', 'holo', 'normal'
@@ -652,7 +779,7 @@ function getFilteredCardItems() {
 }
 
 // --- Binder Grid Rendering (9-Pocket Layout) ---
-async function renderBinderPage() {
+async function renderBinderPage(animateTurn = true) {
   const filteredItems = getFilteredCardItems();
   const totalFiltered = filteredItems.length;
   const maxPages = Math.max(1, Math.ceil(totalFiltered / CARDS_PER_PAGE));
@@ -662,6 +789,10 @@ async function renderBinderPage() {
     appState.currentPage = maxPages;
   }
   const page = appState.currentPage;
+  if (animateTurn && lastRenderedPage !== null && page !== lastRenderedPage) {
+    animateBinderPageTurn(page > lastRenderedPage ? 'forward' : 'backward');
+  }
+  lastRenderedPage = page;
 
   const startIndex = (page - 1) * CARDS_PER_PAGE;
   const pageItems = filteredItems.slice(startIndex, startIndex + CARDS_PER_PAGE);
@@ -728,14 +859,15 @@ async function renderBinderPage() {
       const typeBadges = (card.types || ['normal']).map(t => 
         `<span class="type-pill type-${t.toLowerCase()}">${t}</span>`
       ).join('');
+      const language = getCardLanguageInfo(card.cardLanguage);
 
       slotEl.innerHTML = `
         <div class="card-shine-effect"></div>
-        <span class="slot-badge-num">#${pokeId}</span>
+        <span class="slot-badge-num">#${pokeId}<button class="slot-language-code" title="Klik untuk ubah bahasa kartu (${language.label})" aria-label="Ubah bahasa kartu ${card.name}" data-action="toggle-language" data-id="${pokeId}">· ${language.short}</button></span>
         <button class="slot-action-btn" title="Hapus kartu ini dari binder" data-action="remove" data-id="${pokeId}">✕</button>
         <div class="card-content">
           <div class="card-top">
-            <span class="pokemon-name">${card.name}</span>
+            <span class="pokemon-name" title="${card.name}">${card.name}</span>
             <span class="card-rarity-badge ${rarityBadgeClass}" title="Klik untuk ubah jenis kartu (Holo/Biasa)" data-action="toggle-rarity" data-id="${pokeId}">${rarityLabel}</span>
           </div>
           <div class="pokemon-artwork-box">
@@ -743,7 +875,7 @@ async function renderBinderPage() {
           </div>
           <div class="card-bottom">
             <div class="card-types">${typeBadges}</div>
-            <span class="owned-badge">✓ Tersimpan</span>
+            <span class="owned-badge" title="Kartu tersimpan" aria-label="Kartu tersimpan"><span aria-hidden="true">✓</span><span class="owned-label"> Tersimpan</span></span>
           </div>
         </div>
       `;
@@ -789,9 +921,27 @@ async function addCardToBinder(pokeId, autoJump = true, specifiedRarity = null) 
     return;
   }
 
+  const existingCard = appState.ownedCards[idNum];
+  if (existingCard) {
+    const currentType = (existingCard.cardRarity || 'holo').toUpperCase();
+    const nextType = (specifiedRarity || el.pokeRaritySelect?.value || 'holo').toUpperCase();
+    const currentLanguage = getCardLanguageInfo(existingCard.cardLanguage).label;
+    const nextLanguage = getCardLanguageInfo(el.pokeLanguageSelect?.value || 'en').label;
+    const replace = await showReplaceConfirmation(
+      'Kartu sudah ada di binder',
+      `#${idNum} ${existingCard.name} tersimpan sebagai ${currentType} • ${currentLanguage}.\nApakah ingin menggantinya dengan versi ${nextType} • ${nextLanguage}?`,
+      'Timpa kartu'
+    );
+    if (!replace) {
+      showToast(`Kartu #${idNum} tetap seperti sebelumnya.`);
+      return;
+    }
+  }
+
   showToast(`Mengambil info Pokémon #${idNum}...`);
   const data = await fetchPokemonData(idNum);
   const rarity = specifiedRarity || (el.pokeRaritySelect ? el.pokeRaritySelect.value : 'holo');
+  const cardLanguage = el.pokeLanguageSelect?.value || 'en';
 
   appState.ownedCards[idNum] = {
     id: idNum,
@@ -799,6 +949,7 @@ async function addCardToBinder(pokeId, autoJump = true, specifiedRarity = null) 
     sprite: data.sprite,
     types: data.types,
     cardRarity: rarity,
+    cardLanguage,
     dateAdded: new Date().toISOString()
   };
 
@@ -847,11 +998,31 @@ function toggleCardRarity(pokeId) {
   }
 }
 
-function removeCardFromBinder(pokeId) {
+function toggleCardLanguage(pokeId) {
+  const idNum = parseInt(pokeId, 10);
+  const card = appState.ownedCards[idNum];
+  if (!card) return;
+
+  const cycle = ['en', 'id', 'ja', 'zh'];
+  const currentIndex = cycle.indexOf(card.cardLanguage || 'en');
+  card.cardLanguage = cycle[(currentIndex + 1) % cycle.length];
+  saveDataToLocalStorage();
+  renderBinderPage();
+  showToast(`Bahasa kartu #${idNum} diubah ke ${getCardLanguageInfo(card.cardLanguage).label}.`);
+  if (appState.isGitHubConnected) pushDataToGitHub(true);
+}
+
+async function removeCardFromBinder(pokeId) {
   const idNum = parseInt(pokeId, 10);
   if (appState.ownedCards[idNum]) {
     const cardName = appState.ownedCards[idNum].name;
-    if (confirm(`Hapus kartu Pokémon #${idNum} (${cardName}) dari binder?`)) {
+    const shouldRemove = await showReplaceConfirmation(
+      'Hapus kartu dari binder?',
+      `Kartu #${idNum} ${cardName} akan dihapus dari binder.`,
+      'Hapus kartu',
+      '⌫'
+    );
+    if (shouldRemove) {
       delete appState.ownedCards[idNum];
       saveDataToLocalStorage();
       updateStats();
@@ -961,10 +1132,27 @@ async function processBatchInput(text) {
     return;
   }
 
-  el.batchStatusMsg.textContent = `Menyimpan ${uniqueIds.length} nomor...`;
+  const selectedLanguage = el.batchLanguageSelect ? el.batchLanguageSelect.value : 'en';
+  const languageLabel = getCardLanguageInfo(selectedLanguage).label;
+  const duplicateIds = uniqueIds.filter(id => appState.ownedCards[id]);
+  let idsToSave = uniqueIds;
+  if (duplicateIds.length > 0) {
+    const replaceDuplicates = await showReplaceConfirmation(
+      'Beberapa kartu sudah ada',
+      `Nomor ${duplicateIds.map(id => `#${id}`).join(', ')} sudah tersimpan.\nTimpa dengan kartu berbahasa ${languageLabel}? Jika dibatalkan, kartu lama dipertahankan dan nomor baru tetap disimpan.`,
+      'Timpa kartu lama'
+    );
+    if (!replaceDuplicates) idsToSave = uniqueIds.filter(id => !appState.ownedCards[id]);
+  }
+  if (idsToSave.length === 0) {
+    el.batchStatusMsg.textContent = 'Tidak ada perubahan. Kartu yang sudah ada tetap dipertahankan.';
+    return;
+  }
+
+  el.batchStatusMsg.textContent = `Menyimpan ${idsToSave.length} nomor...`;
   const selectedRarity = el.batchRaritySelect ? el.batchRaritySelect.value : 'holo';
   
-  for (const id of uniqueIds) {
+  for (const id of idsToSave) {
     const data = await fetchPokemonData(id);
     appState.ownedCards[id] = {
       id: id,
@@ -972,6 +1160,7 @@ async function processBatchInput(text) {
       sprite: data.sprite,
       types: data.types,
       cardRarity: selectedRarity,
+      cardLanguage: selectedLanguage,
       dateAdded: new Date().toISOString()
     };
   }
@@ -979,8 +1168,8 @@ async function processBatchInput(text) {
   saveDataToLocalStorage();
   updateStats();
   renderBinderPage();
-  el.batchStatusMsg.textContent = `✅ Berhasil menambahkan ${uniqueIds.length} kartu (${selectedRarity.toUpperCase()}) ke binder!`;
-  showToast(`Berhasil menyimpan ${uniqueIds.length} kartu [${selectedRarity.toUpperCase()}]!`);
+  el.batchStatusMsg.textContent = `✅ Berhasil menyimpan ${idsToSave.length} kartu (${selectedRarity.toUpperCase()}) ke binder!`;
+  showToast(`Berhasil menyimpan ${idsToSave.length} kartu [${selectedRarity.toUpperCase()}]!`);
 
   if (appState.isGitHubConnected) {
     pushDataToGitHub(true);
@@ -989,6 +1178,8 @@ async function processBatchInput(text) {
 
 // --- Event Listeners Setup ---
 function setupEventListeners() {
+  setupBinderSwipeNavigation();
+
   // Add form submit
   el.addForm.addEventListener('submit', (e) => {
     e.preventDefault();
@@ -1036,21 +1227,9 @@ function setupEventListeners() {
     renderBinderPage();
   });
 
-  // Jump page
-  el.btnJump.addEventListener('click', () => {
-    const val = parseInt(el.jumpPageInput.value, 10);
-    if (!isNaN(val)) {
-      let targetPage = val;
-      if (val > TOTAL_PAGES) {
-        targetPage = Math.ceil(val / CARDS_PER_PAGE);
-      }
-      if (targetPage >= 1 && targetPage <= TOTAL_PAGES) {
-        appState.currentPage = targetPage;
-        renderBinderPage();
-      } else {
-        alert(`Halaman tidak valid (1 - ${TOTAL_PAGES})`);
-      }
-    }
+  el.pokemonSearchForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    searchPokemonAndOpen(el.pokemonSearchInput.value);
   });
 
   // Filter toggles
@@ -1080,6 +1259,12 @@ function setupEventListeners() {
       return;
     }
 
+    const toggleLanguageBtn = e.target.closest('[data-action="toggle-language"]');
+    if (toggleLanguageBtn) {
+      toggleCardLanguage(toggleLanguageBtn.dataset.id);
+      return;
+    }
+
     const quickAddArea = e.target.closest('[data-action="quick-add"]');
     if (quickAddArea) {
       const id = quickAddArea.dataset.id;
@@ -1099,8 +1284,14 @@ function setupEventListeners() {
   });
 
   // Reset
-  el.btnResetData.addEventListener('click', () => {
-    if (confirm("Apakah kamu yakin ingin menghapus semua kartu yang tersimpan di binder ini? Tindakan ini tidak dapat dibatalkan (pastikan sudah backup ke JSON atau GitHub)!")) {
+  el.btnResetData.addEventListener('click', async () => {
+    const shouldReset = await showReplaceConfirmation(
+      'Kosongkan binder?',
+      'Semua kartu yang tersimpan akan dihapus dari binder. Tindakan ini tidak dapat dibatalkan.',
+      'Kosongkan binder',
+      '⌫'
+    );
+    if (shouldReset) {
       appState.ownedCards = {};
       saveDataToLocalStorage();
       updateStats();
@@ -1162,6 +1353,15 @@ function setupEventListeners() {
     processBatchInput(text);
   });
 
+  el.btnCancelReplace.addEventListener('click', () => closeReplaceConfirmation(false));
+  el.btnConfirmReplace.addEventListener('click', () => closeReplaceConfirmation(true));
+  el.replaceConfirmModal.addEventListener('click', (e) => {
+    if (e.target === el.replaceConfirmModal) closeReplaceConfirmation(false);
+  });
+  el.replaceConfirmModal.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeReplaceConfirmation(false);
+  });
+
   // GitHub Settings Modal Controls
   el.btnOpenSettings.addEventListener('click', () => {
     el.settingsModal.classList.remove('hidden');
@@ -1218,6 +1418,87 @@ function setupEventListeners() {
   });
 }
 
+function setupBinderSwipeNavigation() {
+  const sheet = el.pocketGrid.closest('.binder-sheet');
+  const frame = sheet?.closest('.binder-leather-frame');
+  if (!sheet || !frame) return;
+
+  let gesture = null;
+  sheet.addEventListener('pointerdown', (event) => {
+    if (!event.isPrimary || (event.pointerType === 'mouse' && event.button !== 0)) return;
+    if (event.target.closest('button, a, input, select, textarea')) return;
+    gesture = {
+      pointerId: event.pointerId,
+      startX: event.clientX,
+      startY: event.clientY,
+      startedAt: performance.now(),
+      direction: null,
+      overlay: null,
+      progress: 0
+    };
+    sheet.setPointerCapture(event.pointerId);
+  });
+
+  window.addEventListener('pointermove', (event) => {
+    if (!gesture || event.pointerId !== gesture.pointerId) return;
+    const dx = event.clientX - gesture.startX;
+    const dy = event.clientY - gesture.startY;
+    if (!gesture.direction) {
+      if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
+      if (Math.abs(dy) > Math.abs(dx)) {
+        gesture = null;
+        return;
+      }
+
+      gesture.direction = dx < 0 ? 'forward' : 'backward';
+      const filteredCount = getFilteredCardItems().length;
+      const maxPages = Math.max(1, Math.ceil(filteredCount / CARDS_PER_PAGE));
+      if ((gesture.direction === 'forward' && appState.currentPage >= maxPages) ||
+          (gesture.direction === 'backward' && appState.currentPage <= 1)) {
+        gesture = null;
+        return;
+      }
+
+      gesture.overlay = createBinderPageOverlay(gesture.direction);
+      if (!gesture.overlay) {
+        gesture = null;
+        return;
+      }
+      frame.classList.add('is-page-dragging');
+    }
+
+    event.preventDefault();
+    const signedDistance = gesture.direction === 'forward' ? -dx : dx;
+    const width = gesture.overlay.getBoundingClientRect().width || sheet.clientWidth;
+    gesture.progress = Math.max(0, Math.min(1, signedDistance / width));
+    const sign = gesture.direction === 'forward' ? -1 : 1;
+    const angle = sign * gesture.progress * 175;
+    const lift = Math.sin(gesture.progress * Math.PI) * 24;
+    gesture.overlay.style.transform = `rotateY(${angle}deg) translateZ(${lift}px)`;
+    gesture.overlay.style.filter = `drop-shadow(${sign * -1 * gesture.progress * 15}px 10px 12px rgba(0,0,0,${0.12 + gesture.progress * 0.24}))`;
+  }, { passive: false });
+
+  const finishGesture = (event, cancelled = false) => {
+    if (!gesture || event.pointerId !== gesture.pointerId) return;
+    const completed = gesture;
+    gesture = null;
+    frame.classList.remove('is-page-dragging');
+    if (!completed.direction || !completed.overlay) return;
+
+    const quickFlick = performance.now() - completed.startedAt < 260 && completed.progress > 0.12;
+    const shouldTurn = !cancelled && (completed.progress >= 0.22 || quickFlick);
+    if (shouldTurn) {
+      appState.currentPage += completed.direction === 'forward' ? 1 : -1;
+      renderBinderPage(false);
+    }
+    settleBinderPageTurn(completed.overlay, completed.direction, shouldTurn);
+    event.preventDefault();
+  };
+
+  window.addEventListener('pointerup', (event) => finishGesture(event));
+  window.addEventListener('pointercancel', (event) => finishGesture(event, true));
+}
+
 // Initial Starter Sample (if clean install)
 function setupSampleCardsIfEmpty() {
   if (Object.keys(appState.ownedCards).length === 0) {
@@ -1227,7 +1508,7 @@ function setupSampleCardsIfEmpty() {
       .then(data => {
         const cards = data.owned ? data.owned : data;
         if (cards && Object.keys(cards).length > 0) {
-          appState.ownedCards = cards;
+          appState.ownedCards = normalizeOwnedCards(cards);
           saveDataToLocalStorage();
           updateStats();
           renderBinderPage();
@@ -1243,6 +1524,7 @@ function setupSampleCardsIfEmpty() {
               name: poke.name,
               sprite: poke.sprite,
               types: poke.types,
+              cardLanguage: 'en',
               dateAdded: new Date().toISOString()
             };
           });
